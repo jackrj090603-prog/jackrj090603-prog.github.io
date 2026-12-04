@@ -3,7 +3,6 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { buildAvatar, surfaceZ } from './avatar.js';
 import { loadGlbAvatar } from './glbAvatar.js';
 import { initDesk } from './desk.js';
-import { initJourney3D } from './journey3d.js';
 import { makeRenderer, frameGate } from './perf.js';
 import { I18N } from './i18n.js';
 
@@ -220,9 +219,6 @@ loadGlbAvatar()
 
 // Segunda cena: avatar trabalhando na mesa ("O que eu faço")
 initDesk(document.getElementById('desk')).catch((err) => console.info('Cena da mesa indisponível:', err?.message ?? err));
-
-// Terceira cena: Mapa 3D Peru → Brasil + gráfico financeiro 3D ("Minha Jornada")
-initJourney3D(document.getElementById('destaques')).catch((err) => console.info('Cena 3D da jornada indisponível:', err?.message ?? err));
 
 /* ---------- Idioma (traduções em js/i18n.js) ---------- */
 function applyLang(lang) {
