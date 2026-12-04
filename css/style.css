@@ -298,8 +298,8 @@ main { position: relative; z-index: 1; }
   letter-spacing: -0.045em;
 }
 .role span { display: block; }
-.role span:first-child { font-size: clamp(2.6rem, 4.7vw, 4.85rem); }
-.role span:last-child { font-size: clamp(2.1rem, 3.65vw, 3.85rem); color: var(--accent); }
+.role span:first-child { font-size: clamp(2.15rem, 3.85vw, 4.05rem); }
+.role span:last-child { font-size: clamp(1.95rem, 3.45vw, 3.65rem); color: var(--accent); }
 
 /* ---------- Redes laterais ---------- */
 .socials {
