@@ -5,9 +5,9 @@
 const UFC = '<span class="brand brand-ufc">UFC · FEAAC</span>';
 const SEBRAE = '<span class="brand brand-sebrae">SEBRAE CE</span>';
 const PERU_BR = '<span class="brand brand-pebr">Lima → Brasil</span>';
-const ENEM = '<span class="brand brand-ufc">960 no ENEM</span>';
-const ENEM_EN = '<span class="brand brand-ufc">960 ENEM Essay</span>';
-const ENEM_ES = '<span class="brand brand-ufc">960 en el ENEM</span>';
+const ENEM = '<span class="brand brand-ufc">940 no ENEM</span>';
+const ENEM_EN = '<span class="brand brand-ufc">940 ENEM Essay</span>';
+const ENEM_ES = '<span class="brand brand-ufc">940 en el ENEM</span>';
 
 export const I18N = {
   pt: {
@@ -49,8 +49,8 @@ export const I18N = {
 
     'edu.title': 'Formação acadêmica',
     'edu1.degree': 'Bacharelado em Ciências Econômicas',
-    'edu1.desc': `Ingresso via ENEM com <strong class="hl">960 na redação</strong> após preparação no Cursinho Popular da FEA-USP. Atuação na <strong class="hl">Sociedade de Debates da UFC</strong>, participação no <strong class="hl">Desafio Quant AI Itaú Asset 2026</strong> e foco em mercado financeiro, valuation e dados.`,
-    'course.0': '960 na Redação do ENEM (Cursinho FEA-USP)',
+    'edu1.desc': `Ingresso via ENEM com <strong class="hl">940 na redação</strong> após preparação no Cursinho Popular da FEA-USP. Atuação na <strong class="hl">Sociedade de Debates da UFC</strong>, participação no <strong class="hl">Desafio Quant AI Itaú Asset 2026</strong> e foco em mercado financeiro, valuation e dados.`,
+    'course.0': '940 na Redação do ENEM (Cursinho FEA-USP)',
     'course.1': 'IA aplicada à produtividade',
     'course.2': 'LGPD e Controle de Dados Pessoais',
     'course.3': 'Curso de Investimentos – Prof. Mira',
@@ -123,7 +123,7 @@ export const I18N = {
     'j1.val': 'Raízes',
     'j1.desc': 'Espanhol nativo · base familiar e origem peruana',
     'j2.unit': 'ENEM',
-    'j2.desc': 'Redação 960 (estrangeiro) · ETEC & Cursinho FEA-USP',
+    'j2.desc': 'Redação 940 (estrangeiro) · ETEC & Cursinho FEA-USP',
     'j3.unit': 'Idiomas',
     'j3.desc': 'UFC (FEAAC) · SEBRAE CE · Mercado Financeiro & BI',
     'duel.note': 'Lima, Peru → São Paulo (ETEC & FEA-USP) → Fortaleza (UFC · SEBRAE CE) · Espanhol · Português · Inglês · Mandarim',
@@ -177,8 +177,8 @@ export const I18N = {
 
     'edu.title': 'Education',
     'edu1.degree': "Bachelor's in Economics",
-    'edu1.desc': `Admitted via ENEM with a <strong class="hl">960/1000 essay score</strong> after preparing at FEA-USP’s community prep course. Active in the <strong class="hl">UFC Debate Society</strong>, <strong class="hl">Itaú Asset Quant AI Challenge 2026</strong>, with focus on financial markets, valuation and data.`,
-    'course.0': '960/1000 ENEM Essay (FEA-USP Prep)',
+    'edu1.desc': `Admitted via ENEM with a <strong class="hl">940/1000 essay score</strong> after preparing at FEA-USP’s community prep course. Active in the <strong class="hl">UFC Debate Society</strong>, <strong class="hl">Itaú Asset Quant AI Challenge 2026</strong>, with focus on financial markets, valuation and data.`,
+    'course.0': '940/1000 ENEM Essay (FEA-USP Prep)',
     'course.1': 'AI Applied to Productivity',
     'course.2': 'LGPD & Personal Data Governance',
     'course.3': 'Investments Course – Prof. Mira',
@@ -251,7 +251,7 @@ export const I18N = {
     'j1.val': 'Roots',
     'j1.desc': 'Native Spanish · Peruvian roots & resilience',
     'j2.unit': 'ENEM',
-    'j2.desc': '960/1000 Essay (non-native) · ETEC & FEA-USP Prep',
+    'j2.desc': '940/1000 Essay (non-native) · ETEC & FEA-USP Prep',
     'j3.unit': 'Languages',
     'j3.desc': 'UFC (FEAAC) · SEBRAE CE · Financial Markets & BI',
     'duel.note': 'Lima, Peru → São Paulo (ETEC & FEA-USP) → Fortaleza (UFC · SEBRAE CE) · Spanish · Portuguese · English · Mandarin',
@@ -305,8 +305,8 @@ export const I18N = {
 
     'edu.title': 'Formación académica',
     'edu1.degree': 'Licenciatura en Ciencias Económicas',
-    'edu1.desc': `Ingreso vía ENEM con <strong class="hl">960 en redacción</strong> tras prepararme en el Cursinho Popular de la FEA-USP. Participación en la <strong class="hl">Sociedad de Debates de la UFC</strong>, <strong class="hl">Desafío Quant AI Itaú Asset 2026</strong> y foco en mercado financiero, valuation y datos.`,
-    'course.0': '960 en Redacción ENEM (Cursinho FEA-USP)',
+    'edu1.desc': `Ingreso vía ENEM con <strong class="hl">940 en redacción</strong> tras prepararme en el Cursinho Popular de la FEA-USP. Participación en la <strong class="hl">Sociedad de Debates de la UFC</strong>, <strong class="hl">Desafío Quant AI Itaú Asset 2026</strong> y foco en mercado financiero, valuation y datos.`,
+    'course.0': '940 en Redacción ENEM (Cursinho FEA-USP)',
     'course.1': 'IA aplicada a la productividad',
     'course.2': 'LGPD y Control de Datos Personales',
     'course.3': 'Curso de Inversiones – Prof. Mira',
@@ -379,7 +379,7 @@ export const I18N = {
     'j1.val': 'Raíces',
     'j1.desc': 'Español nativo · origen peruano y resiliencia',
     'j2.unit': 'ENEM',
-    'j2.desc': 'Redacción 960 (extranjero) · ETEC y Cursinho FEA-USP',
+    'j2.desc': 'Redacción 940 (extranjero) · ETEC y Cursinho FEA-USP',
     'j3.unit': 'Idiomas',
     'j3.desc': 'UFC (FEAAC) · SEBRAE CE · Mercado Financiero y BI',
     'duel.note': 'Lima, Perú → São Paulo (ETEC y FEA-USP) → Fortaleza (UFC · SEBRAE CE) · Español · Portugués · Inglés · Mandarín',
