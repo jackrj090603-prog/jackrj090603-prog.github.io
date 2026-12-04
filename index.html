@@ -201,38 +201,60 @@
         <header class="projects-head">
           <h2><span data-i18n="projects.my">Meus</span> <em data-i18n="projects.title">Projetos</em></h2>
           <div class="projects-progress">
-            <span class="projects-count"><b data-counter>01</b> / <span data-total>05</span></span>
+            <span class="projects-count"><b data-counter>01</b> / <span data-total>08</span></span>
             <span class="bar"><span class="bar-fill"></span></span>
           </div>
         </header>
         <div class="projects-track">
-          <!-- 01: Desafio Quant AI Itaú Asset 2026 (foto na B3) -->
+          <!-- 01: CF TECH — Fatos Relevantes CVM (Web App real ao vivo!) -->
           <article class="pcard featured">
-            <div class="pthumb pthumb-media-wrap">
-              <img class="pthumb-media b3" src="assets/projects/b3-quant.jpg" alt="Jack Gregori Rodriguez no púlpito da B3" loading="lazy" />
-              <span class="pthumb-badge" data-i18n="p1.badge">Itaú Asset · 2026</span>
-            </div>
-            <p class="pnum">01 · <span class="trophy" aria-hidden="true">📈</span> <span data-i18n="p1.kicker">Desafio Quant AI · Mercado Financeiro</span></p>
-            <h3 data-i18n="p1.title">Desafio Quant AI Itaú Asset</h3>
-            <p class="pcat" data-i18n="p1.cat">Mercado Financeiro · IA · Quant</p>
-            <p class="pdesc" data-i18n="p1.desc">Desenvolvimento de soluções quantitativas para o mercado financeiro, aplicando inteligência artificial e análise de dados em investimentos na resolução em equipe de desafios propostos pela Itaú Asset.</p>
+            <a class="pthumb pthumb-cvm" href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener">
+              <span class="pthumb-ui"><i></i><i></i><i></i></span>
+              <span class="pthumb-title cvm-title">FATOS RELEVANTES CVM<br /><small>CF TECH · Ceará Finance · Web App</small></span>
+              <span class="pthumb-badge" data-i18n="p_cvm.badge">App ao vivo</span>
+              <span class="pthumb-arrow" aria-hidden="true">↗</span>
+            </a>
+            <p class="pnum">01 · <span class="trophy" aria-hidden="true">⚡</span> <span data-i18n="p_cvm.kicker">CF TECH · Mercado de Capitais</span></p>
+            <h3 data-i18n="p_cvm.title">Fatos Relevantes CVM</h3>
+            <p class="pcat" data-i18n="p_cvm.cat">Web App · Dados CVM · B3</p>
+            <p class="pdesc" data-i18n="p_cvm.desc">Aplicação web desenvolvida na CF TECH (Ceará Finance) para consulta e acompanhamento de Fatos Relevantes da CVM, facilitando o monitoramento de eventos corporativos na B3.</p>
             <h4 data-i18n="label.tech">Ferramentas</h4>
-            <ul class="ptech" data-tech="python rstudio ai excel"></ul>
+            <ul class="ptech" data-tech="python ai kpis"></ul>
             <div class="plinks">
-              <button type="button" class="plink-btn" data-case="itau" data-i18n="projects.caseBtn">Ver detalhes</button>
+              <a href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener" data-i18n="projects.openApp">Abrir App</a>
+              <button type="button" class="plink-btn" data-case="cvm" data-i18n="projects.caseBtn">Ver detalhes</button>
             </div>
           </article>
 
-          <!-- 02: SEBRAE CE & Siará Tech Summit (foto oficial no evento como expositor) -->
+          <!-- 02: Estudo Quantitativo B3 — Eleições Presidenciais 1994–2026 (13 Slides reais!) -->
+          <article class="pcard featured">
+            <a class="pthumb pthumb-media-wrap" href="estudos/eleicoes-b3.html" target="_blank" rel="noopener">
+              <img class="pthumb-media b3" src="assets/projects/b3-quant.jpg" alt="Jack Rodriguez no púlpito da B3 — Estudo Quantitativo Eleições B3" loading="lazy" />
+              <span class="pthumb-badge" data-i18n="p_b3.badge">Estudo · 13 Slides</span>
+              <span class="pthumb-arrow" aria-hidden="true">↗</span>
+            </a>
+            <p class="pnum">02 · <span class="trophy" aria-hidden="true">📊</span> <span data-i18n="p_b3.kicker">Estudo de Evento · B3 (1994–2026)</span></p>
+            <h3 data-i18n="p_b3.title">Efeito Eleitoral na B3</h3>
+            <p class="pcat" data-i18n="p_b3.cat">Econometria · Ibovespa · Quant Research</p>
+            <p class="pdesc" data-i18n="p_b3.desc">Estudo quantitativo em 13 slides sobre os 9 pleitos do Plano Real (1994–2026): trajetórias do Ibovespa pós-1º e 2º turno, benchmark contra 24 outubros neutros, Volatility Crush e teste de Welch.</p>
+            <h4 data-i18n="label.tech">Ferramentas</h4>
+            <ul class="ptech" data-tech="python rstudio excel kpis"></ul>
+            <div class="plinks">
+              <a href="estudos/eleicoes-b3.html" target="_blank" rel="noopener" data-i18n="projects.readStudy">Ler Estudo</a>
+              <button type="button" class="plink-btn" data-case="eleicoes" data-i18n="projects.caseBtn">Ver detalhes</button>
+            </div>
+          </article>
+
+          <!-- 03: SEBRAE CE & Siará Tech Summit (foto oficial no evento como expositor) -->
           <article class="pcard featured">
             <div class="pthumb pthumb-media-wrap">
               <img class="pthumb-media siara" src="assets/projects/siara-tech-sebrae.jpg" alt="Jack Gregori Rodriguez como expositor no Siará Tech Summit pelo SEBRAE CE" loading="lazy" />
               <span class="pthumb-badge">SEBRAE CE</span>
             </div>
-            <p class="pnum">02 · <span class="trophy" aria-hidden="true">⚡</span> <span data-i18n="p2.kicker">Gestão de Clientes · BI &amp; Automação</span></p>
+            <p class="pnum">03 · <span class="trophy" aria-hidden="true">📈</span> <span data-i18n="p2.kicker">Gestão de Clientes · NPS/CSAT &amp; BI</span></p>
             <h3 data-i18n="p2.title">Dashboards &amp; Automação CRM</h3>
-            <p class="pcat" data-i18n="p2.cat">BI · CRM · Automação de Processos</p>
-            <p class="pdesc" data-i18n="p2.desc">Criação de dashboards gerenciais, consolidação de bases em Excel e automação de rotinas com Power Automate e n8n integradas a SalesFOCO, Índecx, Adobe Commerce e SharePoint no SEBRAE CE.</p>
+            <p class="pcat" data-i18n="p2.cat">Power BI · NPS/CSAT · Transformação Digital</p>
+            <p class="pdesc" data-i18n="p2.desc">Indicadores de NPS e CSAT, dashboards gerenciais no Power BI, consolidação em Excel e automação com Power Automate e n8n integradas a SharePoint, SalesFOCO, Índecx e eventos como o Siará Tech Summit.</p>
             <h4 data-i18n="label.tech">Ferramentas</h4>
             <ul class="ptech" data-tech="powerbi excel powerautomate n8n sharepoint"></ul>
             <div class="plinks">
@@ -240,57 +262,86 @@
             </div>
           </article>
 
-          <!-- 03: Podcast Ceteris Paribus & Conteúdo de Economia -->
+          <!-- 04: Desafio Quant AI Itaú Asset 2026 -->
+          <article class="pcard">
+            <div class="pthumb" style="--h1: 212; --h2: 28;">
+              <span class="pthumb-ui"><i></i><i></i><i></i></span>
+              <span class="pthumb-title">QUANT AI · ITAÚ ASSET<br /><small>Mercado Financeiro · IA · Investimentos</small></span>
+              <span class="pthumb-badge" data-i18n="p1.badge">Itaú Asset · 2026</span>
+            </div>
+            <p class="pnum">04 · <span class="trophy" aria-hidden="true">🏦</span> <span data-i18n="p1.kicker">Desafio Quant AI · Mercado Financeiro</span></p>
+            <h3 data-i18n="p1.title">Desafio Quant AI Itaú Asset</h3>
+            <p class="pcat" data-i18n="p1.cat">Mercado Financeiro · IA · Quant</p>
+            <p class="pdesc" data-i18n="p1.desc">Desenvolvimento em equipe de soluções quantitativas para o mercado financeiro, aplicando inteligência artificial e análise de dados em investimentos na resolução de desafios propostos pela Itaú Asset.</p>
+            <h4 data-i18n="label.tech">Ferramentas</h4>
+            <ul class="ptech" data-tech="python rstudio ai excel"></ul>
+            <div class="plinks">
+              <button type="button" class="plink-btn" data-case="itau" data-i18n="projects.caseBtn">Ver detalhes</button>
+            </div>
+          </article>
+
+          <!-- 05: Spotify — Podcast Ceteris Paribus (projeto dedicado com capa oficial!) -->
           <article class="pcard featured">
-            <a class="pthumb pthumb-ceteris" href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">
-              <svg class="ceteris-curves" viewBox="0 0 320 180" aria-hidden="true">
-                <path d="M52 30 Q145 110 268 150" fill="none" stroke="#5aa8ff" stroke-width="2.4" stroke-linecap="round" opacity="0.9" />
-                <path d="M52 150 Q155 108 268 32" fill="none" stroke="#ffd479" stroke-width="2.4" stroke-linecap="round" opacity="0.92" />
-                <circle cx="160" cy="94" r="5" fill="#38d9a9" />
-              </svg>
-              <span class="pthumb-title ceteris-title">CETERIS PARIBUS<br /><small data-i18n="p5.sub">Podcast de Economia · Jack Rodriguez</small></span>
+            <a class="pthumb pthumb-media-wrap" href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">
+              <img class="pthumb-media ceteris-img" src="assets/projects/ceteris-paribus.jpg" alt="Capa oficial do Podcast de Economia Ceteris Paribus" loading="lazy" />
               <span class="pthumb-badge">Spotify</span>
               <span class="pthumb-arrow" aria-hidden="true">↗</span>
             </a>
-            <p class="pnum">03 · <span class="trophy" aria-hidden="true">🎙️</span> <span data-i18n="p5.kicker">Podcast &amp; Conteúdo · Economia</span></p>
+            <p class="pnum">05 · <span class="trophy" aria-hidden="true">🎙️</span> <span data-i18n="p_sp.kicker">Spotify · Podcast de Economia</span></p>
             <h3>Ceteris Paribus</h3>
-            <p class="pcat" data-i18n="p5.cat">Podcast · YouTube · Jack Economist</p>
-            <p class="pdesc" data-i18n="p5.desc">Projeto autoral de comunicação econômica no Spotify, YouTube e Instagram (@jackrj090603), traduzindo economia, mercado financeiro e negócios de forma acessível e analítica.</p>
-            <h4 data-i18n="label.platforms">Plataformas</h4>
-            <ul class="ptech" data-tech="spotify youtube instagram"></ul>
+            <p class="pcat" data-i18n="p_sp.cat">Tudo mais constante, só que não.</p>
+            <p class="pdesc" data-i18n="p_sp.desc">Podcast autoral no Spotify dedicado a discutir economia, investimentos, mercado financeiro e grandes nomes como Warren Buffett, conectando teorias econômicas ao mundo real.</p>
+            <h4 data-i18n="label.platforms">Plataforma</h4>
+            <ul class="ptech" data-tech="spotify kpis"></ul>
             <div class="plinks">
-              <a href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">Spotify</a>
-              <a href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">YouTube</a>
-              <a href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener" data-i18n="p_sp.cta">Ouvir no Spotify</a>
             </div>
           </article>
 
-          <!-- 04: Ceará Finance & CF Summit 2026 -->
+          <!-- 06: YouTube — Canal Jack Rodriguez (projeto dedicado com imagem oficial!) -->
           <article class="pcard">
-            <div class="pthumb" style="--h1: 212; --h2: 180;">
-              <span class="pthumb-ui"><i></i><i></i><i></i></span>
-              <span class="pthumb-title">CF SUMMIT 2026<br /><small>Ceará Finance · Mercado de Capitais</small></span>
-              <span class="pthumb-badge" data-i18n="p3.badge">Liderança &amp; Tech</span>
-            </div>
-            <p class="pnum">04 · <span data-i18n="p3.kicker">Eventos, Liderança &amp; Mercado Financeiro</span></p>
-            <h3 data-i18n="p3.title">Ceará Finance &amp; CF Summit 2026</h3>
-            <p class="pcat" data-i18n="p3.cat">Liderança · Eventos · Tech &amp; Finanças</p>
-            <p class="pdesc" data-i18n="p3.desc">Participação na organização do CF Summit 2026 e em soluções de dados e automação na liga de mercado financeiro da UFC, conectando estudantes, educação financeira e mercado de capitais.</p>
-            <h4 data-i18n="label.tech">Ferramentas</h4>
-            <ul class="ptech" data-tech="python n8n powerbi ai"></ul>
+            <a class="pthumb pthumb-media-wrap" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">
+              <img class="pthumb-media yt-img" src="assets/projects/youtube-channel.jpg" alt="Canal do YouTube Jack Rodriguez — Cenário Econômico e Trajetória no Brasil" loading="lazy" />
+              <span class="pthumb-badge">YouTube</span>
+              <span class="pthumb-arrow" aria-hidden="true">↗</span>
+            </a>
+            <p class="pnum">06 · <span class="trophy" aria-hidden="true">▶️</span> <span data-i18n="p_yt.kicker">YouTube · @jackrodriguez393</span></p>
+            <h3 data-i18n="p_yt.title">Canal Jack Rodriguez</h3>
+            <p class="pcat" data-i18n="p_yt.cat">Cenário Econômico · SELIC &amp; IPCA · Estrangeiro no Brasil</p>
+            <p class="pdesc" data-i18n="p_yt.desc">Canal no YouTube onde compartilho minha trajetória real como estrangeiro construindo vida acadêmica no Brasil (ENEM e UFC) junto com análises sobre SELIC, IPCA e cenário econômico.</p>
+            <h4 data-i18n="label.platforms">Plataforma</h4>
+            <ul class="ptech" data-tech="youtube kpis"></ul>
             <div class="plinks">
-              <button type="button" class="plink-btn" data-case="cf" data-i18n="projects.caseBtn">Ver detalhes</button>
+              <a href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener" data-i18n="p_yt.cta">Ver no YouTube</a>
             </div>
           </article>
 
-          <!-- 05: Dragão do Mar & Sociedade de Debates da UFC -->
+          <!-- 07: Instagram — Jack Economist (projeto dedicado com perfil oficial!) -->
+          <article class="pcard">
+            <a class="pthumb pthumb-media-wrap" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">
+              <img class="pthumb-media ig-img" src="assets/projects/instagram-jack.jpg" alt="Perfil do Instagram Jack Economist (@jackrj090603)" loading="lazy" />
+              <span class="pthumb-badge">@jackrj090603</span>
+              <span class="pthumb-arrow" aria-hidden="true">↗</span>
+            </a>
+            <p class="pnum">07 · <span class="trophy" aria-hidden="true">📱</span> <span data-i18n="p_ig.kicker">Instagram · Jack Economist (PEBR)</span></p>
+            <h3>Jack Economist</h3>
+            <p class="pcat" data-i18n="p_ig.cat">Investimentos · Livros · ENEM &amp; Pesquisas</p>
+            <p class="pdesc" data-i18n="p_ig.desc">Perfil voltado à divulgação de investimentos, mercado financeiro, leituras recomendadas, pesquisas e bastidores da graduação em Ciências Econômicas na UFC.</p>
+            <h4 data-i18n="label.platforms">Plataforma</h4>
+            <ul class="ptech" data-tech="instagram kpis"></ul>
+            <div class="plinks">
+              <a href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener" data-i18n="p_ig.cta">Abrir Instagram</a>
+            </div>
+          </article>
+
+          <!-- 08: Dragão do Mar & Sociedade de Debates da UFC -->
           <article class="pcard">
             <div class="pthumb" style="--h1: 224; --h2: 40;">
               <span class="pthumb-ui"><i></i><i></i><i></i></span>
               <span class="pthumb-title">MACRO &amp; DEBATES<br /><small>Research · Oratória · Negociação</small></span>
               <span class="pthumb-badge">UFC · Research</span>
             </div>
-            <p class="pnum">05 · <span data-i18n="p4.kicker">Análise Econômica &amp; Comunicação</span></p>
+            <p class="pnum">08 · <span data-i18n="p4.kicker">Análise Econômica &amp; Comunicação</span></p>
             <h3 data-i18n="p4.title">Research &amp; Sociedade de Debates</h3>
             <p class="pcat" data-i18n="p4.cat">Macroeconomia · Argumentação · Negócios</p>
             <p class="pdesc" data-i18n="p4.desc">Produção de análises sobre empresas, indicadores econômicos e cenários macroeconômicos no Dragão do Mar, unida à prática de comunicação, negociação e competições na Sociedade de Debates da UFC.</p>
@@ -357,6 +408,39 @@
         <div class="tech-group">
           <h3 data-i18n="stack.g4">Idiomas</h3>
           <ul class="tech-grid" data-tech="lang_es lang_pt lang_en lang_zh"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DISCRETA: MENTORIAS, AULAS & MATERIAIS (CATÁLOGO WHATSAPP) -->
+    <section class="catalog-strip reveal" id="mentorias" aria-label="Mentorias, Aulas e Materiais">
+      <div class="catalog-inner">
+        <div class="catalog-head">
+          <p class="catalog-kicker" data-i18n="cat.kicker">Mentorias, Aulas &amp; Materiais</p>
+          <p class="catalog-sub" data-i18n="cat.sub">Também ofereço orientações individuais, aulas de idiomas e planilha financeira gratuita pelo WhatsApp.</p>
+        </div>
+        <div class="catalog-chips">
+          <a class="cat-chip free" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Gostaria%20da%20Planilha%20Financeira%20Pessoal." target="_blank" rel="noopener">
+            <span data-i18n="cat.i1">Planilha Financeira Pessoal</span><em data-i18n="cat.free">Gratuita</em>
+          </a>
+          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20em%20Introdu%C3%A7%C3%A3o%20%C3%A0%20Bolsa%20e%20Investimentos." target="_blank" rel="noopener">
+            <span data-i18n="cat.i2">Introdução à Bolsa &amp; Investimentos</span><em>R$ 35</em>
+          </a>
+          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20no%20Planejamento%20para%20Vestibulares%20e%20ENEM." target="_blank" rel="noopener">
+            <span data-i18n="cat.i3">Planejamento p/ Vestibulares &amp; ENEM</span><em>R$ 35</em>
+          </a>
+          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20no%20Guia%20de%20Estudos%20e%20Vida%20Universit%C3%A1ria%20no%20Brasil." target="_blank" rel="noopener">
+            <span data-i18n="cat.i4">Guia Universitário no Brasil</span><em>R$ 35</em>
+          </a>
+          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20na%20Orienta%C3%A7%C3%A3o%20para%20Morar%20e%20Estudar%20no%20Brasil." target="_blank" rel="noopener">
+            <span data-i18n="cat.i5">Orientação: Morar no Brasil</span><em>R$ 40</em>
+          </a>
+          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20nas%20aulas%20de%20Portugu%C3%AAs%20para%20Estrangeiros." target="_blank" rel="noopener">
+            <span data-i18n="cat.i6">Português p/ Estrangeiros</span><em>R$ 30</em>
+          </a>
+          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20nas%20aulas%20de%20Espanhol%20com%20Falante%20Nativo." target="_blank" rel="noopener">
+            <span data-i18n="cat.i7">Espanhol com Nativo</span><em>R$ 30</em>
+          </a>
         </div>
       </div>
     </section>

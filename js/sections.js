@@ -262,6 +262,76 @@ onScroll();
 
 /* ---------- Modal de detalhes (Cases dos Projetos, PT · EN · ES) ---------- */
 const CASES = {
+  cvm: {
+    pt: {
+      kicker: 'CF TECH · Ceará Finance · App em Produção',
+      title: 'Fatos Relevantes CVM — Monitor de Mercado',
+      context: 'Analistas e estudantes de mercado financeiro precisam acompanhar comunicados e Fatos Relevantes oficiais da CVM sem perder tempo garimpando portais dispersos.',
+      actions: [
+        'Desenvolvimento de uma aplicação web publicada em produção na CF TECH (Ceará Finance) para consulta centralizada de Fatos Relevantes da CVM.',
+        'Estruturação dos dados e interface focada em leitura rápida para apoio a análises de empresas listadas na B3.',
+        'Atuação integrada à liga de mercado financeiro da UFC, incluindo a co-organização do CF Summit 2026.',
+      ],
+      tags: ['Fatos Relevantes CVM', 'Web App', 'Python', 'Mercado de Capitais', 'B3', 'CF Summit 2026'],
+    },
+    en: {
+      kicker: 'CF TECH · Ceará Finance · Live Web App',
+      title: 'CVM Material Facts — Market Monitor',
+      context: 'Equity analysts and finance students need fast access to official CVM Material Facts without manually digging through fragmented regulatory filings.',
+      actions: [
+        'Built and shipped a live web application at CF TECH (Ceará Finance) for centralized querying of CVM Material Facts.',
+        'Structured regulatory data into a clean interface built for quick corporate event tracking across B3-listed companies.',
+        'Combined technical delivery with leadership at UFC’s finance league, including co-organizing CF Summit 2026.',
+      ],
+      tags: ['CVM Filings', 'Web App', 'Python', 'Capital Markets', 'B3', 'CF Summit 2026'],
+    },
+    es: {
+      kicker: 'CF TECH · Ceará Finance · App en Producción',
+      title: 'Hechos Relevantes CVM — Monitor de Mercado',
+      context: 'Analistas y estudiantes de finanzas necesitan monitorear comunicados oficiales de la CVM sin perder tiempo buscando en portales dispersos.',
+      actions: [
+        'Desarrollo de una aplicación web publicada en producción en CF TECH (Ceará Finance) para consulta centralizada de Fatos Relevantes de la CVM.',
+        'Estructuración de datos e interfaz pensada para lectura ágil de eventos corporativos en la B3.',
+        'Trabajo integrado en la liga de mercado financiero de la UFC, incluyendo la co-organización del CF Summit 2026.',
+      ],
+      tags: ['Datos CVM', 'Web App', 'Python', 'Mercado de Capitales', 'B3', 'CF Summit 2026'],
+    },
+  },
+  eleicoes: {
+    pt: {
+      kicker: 'CF TECH · Estudo Quantitativo B3 (13 Slides)',
+      title: 'O Efeito Eleitoral na Bolsa de Valores (1994–2026)',
+      context: 'Testar empiricamente se o tradicional "rali eleitoral" na B3 é um padrão real de descompressão de risco ou mera coincidência estatística — separando ideologia de choque de expectativas.',
+      actions: [
+        'Estudo de evento (d0 a d20) nos 9 pleitos do Plano Real (1994–2026) comparados a um benchmark de controle de 24 outubros sem eleição.',
+        'Rigor econométrico isolando a distorção da hiperinflação de 1989 e aplicando o teste estatístico de Welch (p = 0,55) sobre a hipótese ideológica.',
+        'Análise da dinâmica técnica do 2º turno (Sell on the News, Volatility Crush, Delta Hedging e beta político de estatais como PETR4 e BBAS3).',
+      ],
+      tags: ['Estudo de Evento', 'Ibovespa', 'Econometria', 'Teste de Welch', 'Volatility Crush', 'B3 & TSE'],
+    },
+    en: {
+      kicker: 'CF TECH · Quantitative B3 Study (13 Slides)',
+      title: 'The Presidential Election Effect on B3 (1994–2026)',
+      context: 'Empirically testing whether Brazil’s post-election equity rally reflects real risk decompression or statistical noise — separating ideology from expectation shocks.',
+      actions: [
+        'Event study (d0–d20) across all 9 Plano Real presidential elections (1994–2026) benchmarked against 24 non-election Octobers.',
+        'Econometric rigor isolating 1989 hyperinflation distortion and applying Welch’s t-test (p = 0.55) to test ideological myths.',
+        'Analyzed second-round derivatives mechanics (Sell on the News, Volatility Crush, Delta Hedging and state-owned beta in PETR4/BBAS3).',
+      ],
+      tags: ['Event Study', 'Ibovespa', 'Econometrics', 'Welch Test', 'Volatility Crush', 'B3 & TSE'],
+    },
+    es: {
+      kicker: 'CF TECH · Estudio Cuantitativo B3 (13 Slides)',
+      title: 'El Efecto Electoral en la Bolsa de Valores (1994–2026)',
+      context: 'Evaluar empíricamente si el rally electoral en la B3 responde a descompresión real de riesgo o ruido estadístico, separando ideología de sorpresas frente al consenso.',
+      actions: [
+        'Estudio de evento (d0 a d20) en las 9 elecciones del Plan Real (1994–2026) frente a un benchmark de control de 24 octubres neutros.',
+        'Rigor econométrico aislando la hiperinflación de 1989 y aplicando la prueba de Welch (p = 0,55) sobre el mito ideológico.',
+        'Análisis de dinámica técnica de segunda vuelta (Sell on the News, Volatility Crush, Delta Hedging y beta político en PETR4/BBAS3).',
+      ],
+      tags: ['Estudio de Evento', 'Ibovespa', 'Econometría', 'Prueba de Welch', 'Volatility Crush', 'B3 y TSE'],
+    },
+  },
   itau: {
     pt: {
       kicker: 'Itaú Asset · 2026 · Mercado Financeiro',
