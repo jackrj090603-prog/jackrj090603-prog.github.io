@@ -206,6 +206,7 @@ function onScroll() {
   track.style.setProperty('--x', (pp * travel).toFixed(1));
   projects.style.setProperty('--p', pp.toFixed(3));
   counter.textContent = String(Math.min(pcards.length, Math.floor(pp * (pcards.length - 1) + 0.5) + 1)).padStart(2, '0');
+  document.body.classList.toggle('in-projects', pr.top < vh * 0.65 && pr.bottom > vh * 0.25);
 
   // Menu
   let current = -1;
