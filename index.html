@@ -1,501 +1,549 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jack Rodriguez — Comercial, Negócios &amp; Dados</title>
-  <meta name="description" content="Portfólio de Jack Rodriguez — Peruano de Lima morando no Brasil, Ciências Econômicas na UFC (FEAAC), foco em Área Comercial, Gestão de Clientes (NPS/CSAT, CRM, Power BI) no SEBRAE CE, Automação, IA e Mercado Financeiro." />
+  <title>Jack Rodriguez — Portfólio 2026 | Comercial, Negócios &amp; Dados</title>
+  <meta name="description" content="Portfólio editorial de Jack Gregori Rodriguez — Lima (Peru) → Fortaleza (Brasil). Ciências Econômicas (UFC · FEAAC), Gestão de Clientes & CRM no SEBRAE CE, Dados, Automação e Mercado Financeiro." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <meta name="theme-color" content="#071329" />
+  <meta name="theme-color" content="#08090c" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jackrj090603-prog.github.io/" />
-  <meta property="og:title" content="Jack Rodriguez — Comercial, Negócios &amp; Dados" />
-  <meta property="og:description" content="Área Comercial, Gestão de Clientes &amp; CRM no SEBRAE CE · Ciências Econômicas (UFC · FEAAC), Power BI, Automação, IA e Mercado Financeiro. Lima → Brasil · 940 no ENEM." />
+  <meta property="og:title" content="Jack Rodriguez — Portfólio 2026 | Comercial, Negócios &amp; Dados" />
+  <meta property="og:description" content="Área Comercial, Gestão de Clientes &amp; CRM no SEBRAE CE · Ciências Econômicas (UFC), Power BI, Automação e Mercado Financeiro. Lima → Brasil · 940 no ENEM." />
   <meta property="og:image" content="https://jackrj090603-prog.github.io/assets/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Jack Rodriguez — Comercial, Negócios &amp; Dados" />
-  <meta name="twitter:description" content="Comercial, CRM &amp; Gestão de Clientes (SEBRAE CE), Economia (UFC), Power BI, Automação e Mercado Financeiro." />
+  <meta name="twitter:title" content="Jack Rodriguez — Portfólio 2026 | Comercial, Negócios &amp; Dados" />
+  <meta name="twitter:description" content="Área Comercial, CRM &amp; Gestão de Clientes (SEBRAE CE), Economia (UFC), Power BI, Automação e Mercado Financeiro." />
   <meta name="twitter:image" content="https://jackrj090603-prog.github.io/assets/og-cover.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/sections.css" />
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
-      }
-    }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/editorial.css" />
 </head>
 <body>
+  <!-- TOPBAR ARQUITETÔNICA -->
   <header class="topbar">
-    <a class="logo" href="#inicio">JACK<span class="logo-dot">.</span></a>
-    <!-- O e-mail vem de CONTACT_EMAIL em js/sections.js (preenche todos os [data-email]) -->
-    <a class="mail" data-email href="#"></a>
-    <nav class="nav">
-      <a href="#sobre" data-i18n="nav.about">Sobre</a>
-      <a href="#servicos" data-i18n="nav.what">O que eu faço</a>
-      <a href="#projetos" data-i18n="nav.projects">Projetos</a>
-      <a href="#contato" data-i18n="nav.contact">Contato</a>
+    <a class="brand-mark" href="#inicio">JACK RODRIGUEZ <span>// 2026</span></a>
+    <nav class="topnav" aria-label="Navegação principal">
+      <a href="#perfil" data-i18n="nav.profile">//Perfil</a>
+      <a href="#conteudo" data-i18n="nav.content">//Conteúdo</a>
+      <a href="#projetos" data-i18n="nav.projects">//Projetos</a>
+      <a href="#contato" data-i18n="nav.contact">//Contato</a>
     </nav>
-    <a class="cv-pill" href="cv.html" target="_blank" rel="noopener" data-i18n="nav.cv">CV ↗</a>
-    <div class="lang" role="group" aria-label="Idioma">
-      <button data-lang="pt" class="active">PT</button>
-      <button data-lang="en">EN</button>
-      <button data-lang="es">ES</button>
+    <div class="top-actions">
+      <a class="top-cv" href="cv.html" target="_blank" rel="noopener" data-i18n="nav.cv">CV ↗</a>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button type="button" data-lang="pt" class="active">PT</button>
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="es">ES</button>
+      </div>
     </div>
-    <button class="theme-toggle" aria-label="Alternar tema claro/escuro">
-      <svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-    </button>
   </header>
 
-  <!-- Avatar 3D fixo: no hero fica centralizado; no "Sobre" a câmera aproxima e ele vai para a esquerda -->
-  <canvas id="avatar" aria-label="Avatar 3D que acompanha o cursor"></canvas>
-
   <main>
-    <section class="hero" id="inicio">
-      <div class="hero-left">
-        <p class="status-pill"><i class="status-dot" aria-hidden="true"></i><span data-i18n="hero.status">Foco em Área Comercial · Negócios, CRM &amp; Dados</span></p>
-        <p class="greet" data-i18n="hero.greet">Olá! Eu sou</p>
-        <h1 class="name"><span class="name-first">Jack</span><span class="name-last">Rodriguez</span></h1>
-        <p class="origin-tag" data-i18n="hero.origin">LIMA, PERU → FORTALEZA, BRASIL</p>
-        <div class="hero-cta">
-          <a class="btn-primary" href="cv.html" target="_blank" rel="noopener" data-i18n="hero.cvBtn">Ver Currículo ↗</a>
-          <a class="btn-ghost" href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <!-- 01. HERO EDITORIAL (BRANCO PURO — "Porta [Foto] folio") -->
+    <section class="hero-board" id="inicio">
+      <div class="container">
+        <div class="hero-meta-top">
+          <span class="peru-bar">
+            <span class="peru-flag" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span data-i18n="hero.origin">LIMA, PERU → FORTALEZA, BRASIL</span>
+          </span>
+          <span data-i18n="hero.meta">COMERCIAL · NEGÓCIOS · DADOS // 2026</span>
         </div>
-      </div>
-      <div class="hero-right">
-        <p class="stack" data-i18n="hero.stack">comercial · negócios · dados · economia</p>
-        <h2 class="role"><span data-i18n="hero.role1">COMERCIAL</span><span data-i18n="hero.role2">&amp; DADOS</span></h2>
-      </div>
-      <!-- Horizonte sutil dos Andes & Machu Picchu (identidade peruana discreta no fundo) -->
-      <svg class="andes-horizon" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="andesBack" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#5aa8ff" stop-opacity="0.16" />
-            <stop offset="100%" stop-color="#071329" stop-opacity="0" />
-          </linearGradient>
-          <linearGradient id="andesFront" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#122b57" stop-opacity="0.45" />
-            <stop offset="100%" stop-color="#071329" stop-opacity="0" />
-          </linearGradient>
-          <linearGradient id="andesRim" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#5aa8ff" stop-opacity="0" />
-            <stop offset="28%" stop-color="#5aa8ff" stop-opacity="0.38" />
-            <stop offset="50%" stop-color="#ffd479" stop-opacity="0.32" />
-            <stop offset="72%" stop-color="#38d9a9" stop-opacity="0.35" />
-            <stop offset="100%" stop-color="#5aa8ff" stop-opacity="0" />
-          </linearGradient>
-        </defs>
-        <!-- Cordilheira distante -->
-        <path d="M0,220 L0,165 L140,122 L260,148 L415,86 L530,132 L680,114 L820,62 L945,126 L1095,90 L1245,134 L1365,104 L1440,136 L1440,220 Z" fill="url(#andesBack)" />
-        <!-- Silhueta principal inspirada em Machu Picchu / Huayna Picchu -->
-        <path d="M0,220 L0,182 L170,152 L295,168 L440,118 L545,152 L655,144 L760,96 L835,112 L880,82 L960,150 L1115,126 L1265,164 L1380,142 L1440,162 L1440,220 Z" fill="url(#andesFront)" />
-        <!-- Linha luminosa sutil na crista andina -->
-        <path d="M0,182 L170,152 L295,168 L440,118 L545,152 L655,144 L760,96 L835,112 L880,82 L960,150 L1115,126 L1265,164 L1380,142 L1440,162" fill="none" stroke="url(#andesRim)" stroke-width="1.35" />
-      </svg>
-      <span class="scroll-hint" aria-hidden="true"></span>
-    </section>
 
-    <!-- SOBRE -->
-    <section class="about" id="sobre">
-      <div class="about-sticky">
-        <div class="about-copy">
-          <!-- Marca d'água geométrica da Chacana (Cruz Andina) -->
-          <svg class="chacana-bg" viewBox="0 0 120 120" aria-hidden="true">
-            <path d="M48,8 H72 V24 H88 V40 H104 V48 H112 V72 H104 V80 H88 V96 H72 V112 H48 V96 H32 V80 H16 V72 H8 V48 H16 V40 H32 V24 H48 Z" fill="none" stroke="currentColor" stroke-width="1.6" />
-            <circle cx="60" cy="60" r="14" fill="none" stroke="currentColor" stroke-width="1.5" />
-          </svg>
-          <p class="script-label" data-i18n="about.tag">Sobre mim</p>
-          <p class="about-text" data-words data-i18n-html="about.text"></p>
+        <div class="hero-split">
+          <h1 class="hero-word left" aria-label="Portafolio">Porta</h1>
+          <figure class="hero-portrait-frame">
+            <img src="assets/projects/b3-quant.jpg" alt="Jack Gregori Rodriguez no púlpito da B3 em São Paulo" />
+            <figcaption class="portrait-tag tl">JACK RODRIGUEZ</figcaption>
+            <span class="portrait-tag br">B3 · SÃO PAULO</span>
+          </figure>
+          <span class="hero-word right" aria-hidden="true">folio</span>
+        </div>
+
+        <div class="hero-foot">
+          <div class="hero-lead">
+            <p class="hero-status">
+              <i class="status-dot" aria-hidden="true"></i>
+              <span data-i18n="hero.status">Foco em Área Comercial · Gestão de Clientes, CRM &amp; Dados</span>
+            </p>
+            <p class="hero-name-line">
+              Jack Gregori Rodriguez <span data-i18n="hero.sub">// Ciências Econômicas · UFC · SEBRAE CE</span>
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="cv.html" target="_blank" rel="noopener" data-i18n="hero.cvBtn">Ver Currículo ↗</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- O QUE EU FAÇO: avatar na mesa + cards com borda tracejada -->
-    <section class="services" id="servicos">
-      <h2 class="mix-title reveal">
-        <span class="b" data-i18n="services.t1">O</span> <span class="i" data-i18n="services.t2">que</span><br />
-        <span class="b" data-i18n="services.t3">eu</span> <span class="a" data-i18n="services.t4">faço</span>
-      </h2>
-      <div class="desk-stage">
-        <canvas id="desk" aria-label="Avatar 3D trabalhando no computador"></canvas>
-      </div>
-      <div class="svc-list">
-        <article class="svc open">
-          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-          <button class="svc-head" aria-expanded="true">
-            <h3 data-i18n="svc1.title">COMERCIAL, GESTÃO DE CLIENTES &amp; CRM</h3>
-            <span class="chev" aria-hidden="true"></span>
-          </button>
-          <div class="svc-body"><div>
-            <h4 data-i18n="label.desc">Descrição</h4>
-            <p data-i18n="svc1.desc">Atendimento consultivo, negociação, relacionamento com clientes e parceiros, gestão de indicadores de experiência (NPS e CSAT), dashboards comerciais no Power BI e operação de CRM para impulsionar retenção e receita.</p>
-            <h4 data-i18n="label.skills">Skills &amp; ferramentas</h4>
-            <ul class="tags"><li data-i18n="svc1.sales">Comercial &amp; Negociação</li><li>CRM · SalesFOCO</li><li>NPS &amp; CSAT</li><li>Power BI</li><li data-i18n="svc1.excel">Excel Avançado</li></ul>
-          </div></div>
-        </article>
-        <article class="svc">
-          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-          <button class="svc-head" aria-expanded="false">
-            <h3 data-i18n="svc3.title">AUTOMAÇÃO COMERCIAL, DADOS &amp; IA</h3>
-            <span class="chev" aria-hidden="true"></span>
-          </button>
-          <div class="svc-body"><div>
-            <h4 data-i18n="label.desc">Descrição</h4>
-            <p data-i18n="svc3.desc">Tecnologia como vantagem competitiva na rotina comercial e de gestão: transformo processos manuais em fluxos simples e automatizados com IA generativa, Power Automate, n8n, Python e plataformas corporativas.</p>
-            <h4 data-i18n="label.skills">Skills &amp; ferramentas</h4>
-            <ul class="tags"><li>Power Automate</li><li>n8n</li><li data-i18n="svc3.ai">IA Generativa</li><li>Python</li><li>SharePoint · Índecx</li></ul>
-          </div></div>
-        </article>
-        <article class="svc">
-          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
-          <button class="svc-head" aria-expanded="false">
-            <h3 data-i18n="svc2.title">ECONOMIA &amp; MERCADO FINANCEIRO</h3>
-            <span class="chev" aria-hidden="true"></span>
-          </button>
-          <div class="svc-body"><div>
-            <h4 data-i18n="label.desc">Descrição</h4>
-            <p data-i18n="svc2.desc">Sólida bagagem em Ciências Econômicas, leitura de cenário macroeconômico, análise de empresas, valuation, renda variável e estudos quantitativos — diferencial analítico para decisões de negócios e conversas consultivas com clientes.</p>
-            <h4 data-i18n="label.skills">Skills &amp; ferramentas</h4>
-            <ul class="tags"><li data-i18n="svc2.macro">Macroeconomia</li><li data-i18n="svc2.fund">Análise de Empresas</li><li>Valuation</li><li data-i18n="svc2.equities">Renda Variável &amp; ETFs</li><li>RStudio</li></ul>
-          </div></div>
-        </article>
+    <!-- 02. PERFIL & CV EXECUTIVO (PRETO ABSOLUTO — 2 COLUNAS) -->
+    <section class="cv-board" id="perfil">
+      <div class="container">
+        <div class="cv-grid">
+          <aside class="bio-aside reveal">
+            <div class="bio-photo">
+              <img src="assets/projects/siara-tech-sebrae.jpg" alt="Jack Gregori Rodriguez no Siará Tech Summit pelo SEBRAE CE" loading="lazy" />
+            </div>
+            <p class="bio-kicker" data-i18n="bio.kicker">//SOBRE MIM</p>
+            <p class="bio-text" data-i18n-html="bio.text">
+              Olá! Sou <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Peru) e residente em Fortaleza (Brasil). Comecei praticamente do zero no país, estudei no Cursinho Popular da FEA-USP, alcancei <strong>940 na Redação do ENEM</strong> e hoje curso Ciências Econômicas na <strong>UFC</strong>. Meu foco é construir carreira na <strong>Área Comercial e de Negócios</strong> — unindo comunicação consultiva, CRM e gestão de clientes no <strong>SEBRAE CE</strong> à execução prática em Dados, Automação e visão econômica.
+            </p>
+            <p class="bio-origin">
+              <span class="peru-flag" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span data-i18n="bio.origin">PERUANO DE ORIGEM · BRASILEIRO DE CORAÇÃO</span>
+            </p>
+          </aside>
+
+          <div class="cv-table">
+            <!-- //EXPERIÊNCIA -->
+            <div class="cv-row reveal">
+              <h2 class="cv-label" data-i18n="cv.exp">//EXPERIÊNCIA</h2>
+              <div class="cv-list">
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="job1.role">Estagiário de Gestão de Clientes</h3>
+                  <span class="cv-meta">SEBRAE CE · <span data-i18n="job1.date">Jun/2026 – Atual</span></span>
+                  <p class="cv-detail" data-i18n="job1.desc">Indicadores de NPS e CSAT, dashboards gerenciais no Power BI, CRM (SalesFOCO, Índecx, Adobe Commerce), automação com Power Automate e n8n, apoio comercial e eventos como o Siará Tech Summit.</p>
+                </article>
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="job2.role">Redator de Mercado Financeiro</h3>
+                  <span class="cv-meta">Dragão do Mar · <span data-i18n="job2.date">Jun/2026 – Atual</span></span>
+                  <p class="cv-detail" data-i18n="job2.desc">Análises sobre empresas, indicadores econômicos, cenários macroeconômicos, política monetária e tendências de mercado.</p>
+                </article>
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="job3.role">Analista Tech &amp; Org. CF Summit</h3>
+                  <span class="cv-meta">Ceará Finance · UFC · 2026</span>
+                  <p class="cv-detail" data-i18n="job3.desc">Projetos de dados e tecnologia para mercado de capitais e co-organização do CF Summit 2026 (planejamento, comunicação e relacionamento com parceiros).</p>
+                </article>
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="job4.role">Estagiário de Auditoria Financeira</h3>
+                  <span class="cv-meta">Coco Bambu · <span data-i18n="job4.date">Ago – Out/2025</span></span>
+                  <p class="cv-detail" data-i18n="job4.desc">Avaliação de controles internos, rotinas de contas a pagar, análise de processos financeiros e identificação de riscos operacionais.</p>
+                </article>
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="job5.role">Voluntário Global &amp; Secretaria</h3>
+                  <span class="cv-meta">AIESEC · CAECO UFC · 2025 – 2026</span>
+                  <p class="cv-detail" data-i18n="job5.desc">Atendimento consultivo, negociação e habilidades comerciais em ambiente multicultural na AIESEC (Ago–Out/2025) e apoio administrativo/projetos no CAECO (Ago/2025–Mai/2026).</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- //FORMAÇÃO -->
+            <div class="cv-row reveal">
+              <h2 class="cv-label" data-i18n="cv.edu">//FORMAÇÃO</h2>
+              <div class="cv-list">
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="edu1.degree">Bacharelado em Ciências Econômicas</h3>
+                  <span class="cv-meta">UFC · FEAAC · <span data-i18n="edu1.date">2025 – Atual</span></span>
+                  <p class="cv-detail" data-i18n="edu1.desc">Ingresso via ENEM com 940 na redação (Cursinho Popular FEA-USP). Participação na Sociedade de Debates da UFC (oratória e negociação) e Desafio Quant AI Itaú Asset 2026.</p>
+                </article>
+                <article class="cv-item">
+                  <h3 class="cv-role" data-i18n="edu2.degree">Técnico em Administração</h3>
+                  <span class="cv-meta">ETEC Martin Luther King – SP · <span data-i18n="edu2.status">1 ano cursado</span></span>
+                  <p class="cv-detail" data-i18n="edu2.desc">1 ano cursado (incompleto) com base em gestão empresarial, finanças e organização administrativa durante o período em São Paulo, antes da mudança para Fortaleza para cursar Economia na UFC.</p>
+                </article>
+              </div>
+            </div>
+
+            <!-- //ENFOQUE -->
+            <div class="cv-row reveal">
+              <h2 class="cv-label" data-i18n="cv.focus">//ENFOQUE</h2>
+              <ul class="cv-cols-2">
+                <li data-i18n-html="focus.1">Comercial &amp; Negociação <span>01</span></li>
+                <li data-i18n-html="focus.2">Gestão de Clientes · NPS/CSAT <span>02</span></li>
+                <li data-i18n-html="focus.3">CRM &amp; Transformação Digital <span>03</span></li>
+                <li data-i18n-html="focus.4">Business Intelligence (Power BI) <span>04</span></li>
+                <li data-i18n-html="focus.5">Automação &amp; IA Aplicada <span>05</span></li>
+                <li data-i18n-html="focus.6">Economia &amp; Mercado Financeiro <span>06</span></li>
+              </ul>
+            </div>
+
+            <!-- //FERRAMENTAS -->
+            <div class="cv-row reveal">
+              <h2 class="cv-label" data-i18n="cv.tools">//FERRAMENTAS</h2>
+              <ul class="cv-tags">
+                <li>Power BI</li>
+                <li data-i18n="tool.excel">Excel Avançado</li>
+                <li>Python</li>
+                <li>RStudio</li>
+                <li>Power Automate</li>
+                <li>n8n</li>
+                <li data-i18n="tool.ai">IA Generativa</li>
+                <li>SalesFOCO</li>
+                <li>Índecx</li>
+                <li>Adobe Commerce</li>
+                <li>SharePoint</li>
+              </ul>
+            </div>
+
+            <!-- //IDIOMAS -->
+            <div class="cv-row reveal">
+              <h2 class="cv-label" data-i18n="cv.lang">//IDIOMAS</h2>
+              <ul class="cv-cols-2">
+                <li data-i18n-html="lang.es">Espanhol <span>Nativo</span></li>
+                <li data-i18n-html="lang.pt">Português <span>Avançado</span></li>
+                <li data-i18n-html="lang.en">Inglês <span>Intermediário</span></li>
+                <li data-i18n-html="lang.zh">Mandarim <span>Básico</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Filete andino minimalista (Chacana) -->
-    <div class="andean-divider" aria-hidden="true">
-      <svg viewBox="0 0 32 32" width="16" height="16"><path d="M12,2 H20 V7 H25 V12 H30 V20 H25 V25 H20 V30 H12 V25 H7 V20 H2 V12 H7 V7 H12 Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="3.2" fill="currentColor"/></svg>
-    </div>
-
-    <!-- CARREIRA -->
-    <section class="career" id="carreira">
-      <h2 class="center-title reveal">
-        <span data-i18n="career.t1">Minha carreira</span> <em>&amp;</em><br /><span data-i18n="career.t2">experiência</span>
-      </h2>
-      <div class="timeline">
-        <span class="timeline-line"><span class="timeline-dot"></span></span>
-        <article class="job">
-          <div class="job-role"><h3 data-i18n="job1.role">Estagiário de Gestão de Clientes</h3><p class="job-org"><span class="brand brand-sebrae">SEBRAE CE</span></p></div>
-          <p class="job-years">Jun/2026 –<br /><span data-i18n="years.now">Atual</span></p>
-          <p class="job-desc" data-i18n="job1.desc">Construção e acompanhamento de indicadores de NPS e CSAT, relatórios gerenciais no Power BI e projetos de transformação digital. Automação de processos com Power Automate e n8n, apoio ao relacionamento com clientes, eventos (Siará Tech Summit) e uso de Excel, SharePoint, SalesFOCO, Índecx e Adobe Commerce.</p>
-        </article>
-        <article class="job">
-          <div class="job-role"><h3 data-i18n="job2.role">Redator de Mercado Financeiro</h3><p class="job-org"><span class="brand brand-dragao">Dragão do Mar</span></p></div>
-          <p class="job-years">Jun/2026 –<br /><span data-i18n="years.now">Atual</span></p>
-          <p class="job-desc" data-i18n="job2.desc">Produção de análises sobre empresas, mercado financeiro e indicadores econômicos, além de pesquisa contínua de cenários macroeconômicos, política monetária e tendências de mercado.</p>
-        </article>
-        <article class="job">
-          <div class="job-role"><h3 data-i18n="job3.role">Analista Tech &amp; Org. CF Summit</h3><p class="job-org"><span class="brand brand-ceara">Ceará Finance · UFC</span></p></div>
-          <p class="job-years">2026</p>
-          <p class="job-desc" data-i18n="job3.desc">Atuação em projetos de tecnologia, dados e educação financeira ligados ao mercado de capitais na UFC, além da co-organização do CF Summit 2026 (planejamento, comunicação e relacionamento). Ciclo encerrado com orgulho para focar em novos projetos.</p>
-        </article>
-        <article class="job">
-          <div class="job-role"><h3 data-i18n="job4.role">Estagiário de Auditoria Financeira</h3><p class="job-org"><span class="brand brand-coco">Coco Bambu</span></p></div>
-          <p class="job-years">Ago – Out<br />2025</p>
-          <p class="job-desc" data-i18n="job4.desc">Avaliação de controles internos, rotinas de contas a pagar, análise de processos financeiros e identificação de riscos e inconsistências operacionais.</p>
-        </article>
-        <article class="job">
-          <div class="job-role"><h3 data-i18n="job5.role">Voluntário Global &amp; Assistente de Secretaria</h3><p class="job-org"><span class="brand brand-aiesec">AIESEC</span> <span class="brand brand-ufc">CAECO · UFC</span></p></div>
-          <p class="job-years">Ago/2025 –<br />Mai/2026</p>
-          <p class="job-desc" data-i18n="job5.desc">Na AIESEC (Ago–Out 2025), atuação em ambiente multicultural com atendimento consultivo, negociação e habilidades comerciais. No CAECO (Ago 2025–Mai 2026), elaboração de documentos e participação no planejamento de atividades e projetos.</p>
-        </article>
-      </div>
-
-      <!-- FORMAÇÃO ACADÊMICA & CURSOS -->
-      <h3 class="edu-title reveal" data-i18n="edu.title">Formação acadêmica</h3>
-      <div class="timeline edu">
-        <article class="job active">
-          <div class="job-role"><h3 data-i18n="edu1.degree">Bacharelado em Ciências Econômicas</h3><p class="job-org"><span class="brand brand-ufc">UFC · FEAAC (Noturno)</span></p></div>
-          <p class="job-years">2025 –<br /><span data-i18n="years.now">Atual</span></p>
-          <div class="job-desc">
-            <p data-i18n-html="edu1.desc"></p>
-            <ul class="edu-courses">
-              <li data-i18n="course.0">940 na Redação do ENEM (Cursinho FEA-USP)</li>
-              <li data-i18n="course.1">IA aplicada à produtividade</li>
-              <li data-i18n="course.2">LGPD e Controle de Dados Pessoais</li>
-              <li data-i18n="course.3">Curso de Investimentos – Prof. Mira</li>
-            </ul>
-          </div>
-        </article>
-        <article class="job active">
-          <div class="job-role"><h3 data-i18n="edu2.degree">Técnico em Administração</h3><p class="job-org"><span class="brand brand-etec">ETEC Martin Luther King – SP</span></p></div>
-          <p class="job-years"><span data-i18n="edu2.status">1 ano cursado</span></p>
-          <p class="job-desc" data-i18n="edu2.desc">1 ano cursado (incompleto) com base em gestão empresarial, finanças e organização administrativa durante o período em São Paulo, antes da mudança para Fortaleza para cursar Economia na UFC.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- PROJETOS & VIVÊNCIAS: carrossel horizontal movido pela rolagem -->
-    <section class="projects" id="projetos">
-      <div class="projects-sticky">
-        <header class="projects-head">
-          <h2><span data-i18n="projects.my">Meus</span> <em data-i18n="projects.title">Projetos</em></h2>
-          <div class="projects-progress">
-            <span class="projects-count"><b data-counter>01</b> / <span data-total>05</span></span>
-            <span class="bar"><span class="bar-fill"></span></span>
-          </div>
+    <!-- 03. CONTEÚDO — ÍNDICE 4 COLUNAS (BRANCO PURO) -->
+    <section class="index-board" id="conteudo">
+      <div class="container">
+        <header class="board-head reveal">
+          <h2 class="board-title" data-i18n="idx.title">CONTEÚDO</h2>
+          <span class="board-year">2025 – 2026 //</span>
         </header>
-        <div class="projects-track">
-          <!-- 01: CF TECH — Fatos Relevantes CVM (Web App real ao vivo com print oficial!) -->
-          <article class="pcard featured">
-            <a class="pthumb pthumb-media-wrap pthumb-cvm-wrap" href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener">
-              <img class="pthumb-media cvm-img" src="assets/projects/cvm-fatos.png" alt="Tela oficial do app Fatos Relevantes CVM — CF TECH Ceará Finance" loading="lazy" />
-              <span class="pthumb-badge" data-i18n="p_cvm.badge">App ao vivo</span>
-              <span class="pthumb-arrow" aria-hidden="true">↗</span>
-            </a>
-            <p class="pnum">01 · <span class="trophy" aria-hidden="true">⚡</span> <span data-i18n="p_cvm.kicker">CF TECH · Mercado de Capitais</span></p>
-            <h3 data-i18n="p_cvm.title">Fatos Relevantes CVM</h3>
-            <p class="pcat" data-i18n="p_cvm.cat">Web App · Dados CVM · B3</p>
-            <p class="pdesc" data-i18n="p_cvm.desc">Aplicação web desenvolvida na CF TECH (Ceará Finance) para consulta e acompanhamento de Fatos Relevantes da CVM, facilitando o monitoramento de eventos corporativos na B3.</p>
-            <h4 data-i18n="label.tech">Ferramentas</h4>
-            <ul class="ptech" data-tech="python ai kpis"></ul>
-            <div class="plinks">
-              <a href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener" data-i18n="projects.openApp">Abrir App</a>
-              <button type="button" class="plink-btn" data-case="cvm" data-i18n="projects.caseBtn">Ver detalhes</button>
-            </div>
-          </article>
 
-          <!-- 02: Estudo Quantitativo B3 — Eleições Presidenciais 1994–2026 (13 Slides reais!) -->
-          <article class="pcard featured">
-            <a class="pthumb pthumb-media-wrap" href="estudos/eleicoes-b3.html" target="_blank" rel="noopener">
-              <img class="pthumb-media b3" src="assets/projects/b3-quant.jpg" alt="Jack Rodriguez no púlpito da B3 — Estudo Quantitativo Eleições B3" loading="lazy" />
-              <span class="pthumb-badge" data-i18n="p_b3.badge">Estudo · 13 Slides</span>
-              <span class="pthumb-arrow" aria-hidden="true">↗</span>
-            </a>
-            <p class="pnum">02 · <span class="trophy" aria-hidden="true">📊</span> <span data-i18n="p_b3.kicker">Estudo de Evento · B3 (1994–2026)</span></p>
-            <h3 data-i18n="p_b3.title">Efeito Eleitoral na B3</h3>
-            <p class="pcat" data-i18n="p_b3.cat">Econometria · Ibovespa · Quant Research</p>
-            <p class="pdesc" data-i18n="p_b3.desc">Estudo quantitativo em 13 slides sobre os 9 pleitos do Plano Real (1994–2026): trajetórias do Ibovespa pós-1º e 2º turno, benchmark contra 24 outubros neutros, Volatility Crush e teste de Welch.</p>
-            <h4 data-i18n="label.tech">Ferramentas</h4>
-            <ul class="ptech" data-tech="python rstudio excel kpis"></ul>
-            <div class="plinks">
-              <a href="estudos/eleicoes-b3.html" target="_blank" rel="noopener" data-i18n="projects.readStudy">Ler Estudo</a>
-              <button type="button" class="plink-btn" data-case="eleicoes" data-i18n="projects.caseBtn">Ver detalhes</button>
+        <div class="pillar-grid">
+          <a class="pillar-card reveal" href="#perfil" style="--pillar-color: #2563eb;">
+            <div class="pillar-top">
+              <span class="pillar-num">01</span>
+              <span class="pillar-arrow" aria-hidden="true">↗</span>
             </div>
-          </article>
+            <div class="pillar-body">
+              <h3 data-i18n-html="pil1.title">Comercial &amp; CRM<em>*</em></h3>
+              <p data-i18n="pil1.desc">Atendimento consultivo, negociação, jornada do cliente (NPS/CSAT) e operação de CRM (SalesFOCO, Índecx, Adobe Commerce).</p>
+            </div>
+          </a>
 
-          <!-- 03: Spotify — Podcast Ceteris Paribus (projeto dedicado com capa oficial!) -->
-          <article class="pcard featured">
-            <a class="pthumb pthumb-media-wrap pthumb-ceteris-wrap" href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">
-              <img class="pthumb-media ceteris-img" src="assets/projects/ceteris-paribus.jpg" alt="Capa oficial do Podcast de Economia Ceteris Paribus" loading="lazy" />
-              <span class="pthumb-badge">Spotify</span>
-              <span class="pthumb-arrow" aria-hidden="true">↗</span>
-            </a>
-            <p class="pnum">03 · <span class="trophy" aria-hidden="true">🎙️</span> <span data-i18n="p_sp.kicker">Spotify · Podcast de Economia</span></p>
-            <h3>Ceteris Paribus</h3>
-            <p class="pcat" data-i18n="p_sp.cat">Tudo mais constante, só que não.</p>
-            <p class="pdesc" data-i18n="p_sp.desc">Podcast autoral no Spotify dedicado a discutir economia, investimentos, mercado financeiro e grandes nomes como Warren Buffett, conectando teorias econômicas ao mundo real.</p>
-            <h4 data-i18n="label.platforms">Plataforma</h4>
-            <ul class="ptech" data-tech="spotify kpis"></ul>
-            <div class="plinks">
-              <a href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener" data-i18n="p_sp.cta">Ouvir no Spotify</a>
+          <a class="pillar-card reveal" href="#perfil" style="--pillar-color: #10b981;">
+            <div class="pillar-top">
+              <span class="pillar-num">02</span>
+              <span class="pillar-arrow" aria-hidden="true">↗</span>
             </div>
-          </article>
+            <div class="pillar-body">
+              <h3 data-i18n-html="pil2.title">Dados &amp; Automação<em>*</em></h3>
+              <p data-i18n="pil2.desc">Dashboards executivos em Power BI, Excel Avançado, Python e fluxos automatizados com Power Automate, n8n e IA aplicada.</p>
+            </div>
+          </a>
 
-          <!-- 04: YouTube — Canal Jack Rodriguez (projeto dedicado com imagem oficial!) -->
-          <article class="pcard">
-            <a class="pthumb pthumb-media-wrap pthumb-yt-wrap" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">
-              <img class="pthumb-media yt-img" src="assets/projects/youtube-channel.jpg" alt="Canal do YouTube Jack Rodriguez — Cenário Econômico e Trajetória no Brasil" loading="lazy" />
-              <span class="pthumb-badge">YouTube</span>
-              <span class="pthumb-arrow" aria-hidden="true">↗</span>
-            </a>
-            <p class="pnum">04 · <span class="trophy" aria-hidden="true">▶️</span> <span data-i18n="p_yt.kicker">YouTube · @jackrodriguez393</span></p>
-            <h3 data-i18n="p_yt.title">Canal Jack Rodriguez</h3>
-            <p class="pcat" data-i18n="p_yt.cat">Cenário Econômico · SELIC &amp; IPCA · Estrangeiro no Brasil</p>
-            <p class="pdesc" data-i18n="p_yt.desc">Canal no YouTube onde compartilho minha trajetória real como estrangeiro construindo vida acadêmica no Brasil (ENEM e UFC) junto com análises sobre SELIC, IPCA e cenário econômico.</p>
-            <h4 data-i18n="label.platforms">Plataforma</h4>
-            <ul class="ptech" data-tech="youtube kpis"></ul>
-            <div class="plinks">
-              <a href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener" data-i18n="p_yt.cta">Ver no YouTube</a>
+          <a class="pillar-card reveal" href="#projetos" style="--pillar-color: #d97706;">
+            <div class="pillar-top">
+              <span class="pillar-num">03</span>
+              <span class="pillar-arrow" aria-hidden="true">↗</span>
             </div>
-          </article>
+            <div class="pillar-body">
+              <h3 data-i18n-html="pil3.title">Mercado &amp; Research<em>*</em></h3>
+              <p data-i18n="pil3.desc">Web app de Fatos Relevantes da CVM, estudo quantitativo de eleições na B3 (1994–2026), econometria e visão macroeconômica.</p>
+            </div>
+          </a>
 
-          <!-- 05: Instagram — Jack Economist (projeto dedicado com perfil oficial!) -->
-          <article class="pcard">
-            <a class="pthumb pthumb-media-wrap pthumb-ig-wrap" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">
-              <img class="pthumb-media ig-img" src="assets/projects/instagram-jack.jpg" alt="Perfil do Instagram Jack Economist (@jackrj090603)" loading="lazy" />
-              <span class="pthumb-badge">@jackrj090603</span>
-              <span class="pthumb-arrow" aria-hidden="true">↗</span>
-            </a>
-            <p class="pnum">05 · <span class="trophy" aria-hidden="true">📱</span> <span data-i18n="p_ig.kicker">Instagram · Jack Economist (PEBR)</span></p>
-            <h3>Jack Economist</h3>
-            <p class="pcat" data-i18n="p_ig.cat">Investimentos · Livros · ENEM &amp; Pesquisas</p>
-            <p class="pdesc" data-i18n="p_ig.desc">Perfil voltado à divulgação de investimentos, mercado financeiro, leituras recomendadas, pesquisas e bastidores da graduação em Ciências Econômicas na UFC.</p>
-            <h4 data-i18n="label.platforms">Plataforma</h4>
-            <ul class="ptech" data-tech="instagram kpis"></ul>
-            <div class="plinks">
-              <a href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener" data-i18n="p_ig.cta">Abrir Instagram</a>
+          <a class="pillar-card reveal" href="#midia" style="--pillar-color: #dc2626;">
+            <div class="pillar-top">
+              <span class="pillar-num">04</span>
+              <span class="pillar-arrow" aria-hidden="true">↗</span>
             </div>
-          </article>
+            <div class="pillar-body">
+              <h3 data-i18n-html="pil4.title">Mídia &amp; Conteúdo<em>*</em></h3>
+              <p data-i18n="pil4.desc">Comunicação clara em economia, investimentos e trajetória no Brasil via Spotify (Ceteris Paribus), YouTube e Instagram.</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="taxonomy-bar reveal">
+          <span class="taxonomy-label" data-i18n="idx.taxLabel">//ÁREAS DE ATUAÇÃO</span>
+          <ul class="taxonomy-list">
+            <li data-i18n="tax.1">Comercial</li>
+            <li data-i18n="tax.2">Gestão de Clientes</li>
+            <li data-i18n="tax.3">CRM &amp; BI</li>
+            <li data-i18n="tax.4">Automação &amp; IA</li>
+            <li data-i18n="tax.5">Research</li>
+            <li data-i18n="tax.6">Comunicação</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- Filete andino minimalista (Chacana) -->
-    <div class="andean-divider" aria-hidden="true">
-      <svg viewBox="0 0 32 32" width="16" height="16"><path d="M12,2 H20 V7 H25 V12 H30 V20 H25 V25 H20 V30 H12 V25 H7 V20 H2 V12 H7 V7 H12 Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16" cy="16" r="3.2" fill="currentColor"/></svg>
+    <!-- 04. PROJETOS SELECIONADOS — BANNER ESCURO -->
+    <div class="section-banner dark" id="projetos">
+      <div class="container">
+        <div class="banner-inner reveal">
+          <div class="banner-left">
+            <span class="banner-ghost" aria-hidden="true">01</span>
+            <div class="banner-titles">
+              <p data-i18n="sec1.kicker">//PROJETOS EM PRODUÇÃO · MERCADO &amp; DADOS</p>
+              <h2 data-i18n="sec1.title">Projetos Selecionados</h2>
+            </div>
+          </div>
+          <span class="banner-arrow" aria-hidden="true">↗</span>
+        </div>
+      </div>
     </div>
 
-    <!-- TECNOLOGIAS & IDIOMAS: ícones em círculos que ganham cor no hover, agrupados -->
-    <section class="stack-section" id="tecnologias">
-      <h2 class="center-title upper reveal" data-i18n="stack.title">Minhas Ferramentas</h2>
-      <p class="script-label center reveal" data-i18n="stack.sub">Hard skills &amp; idiomas</p>
-      <div class="tech-groups">
-        <div class="tech-group">
-          <h3 data-i18n="stack.g1">Dados &amp; Análise</h3>
-          <ul class="tech-grid" data-tech="excel powerbi python rstudio"></ul>
-        </div>
-        <div class="tech-group">
-          <h3 data-i18n="stack.g2">Automação &amp; IA</h3>
-          <ul class="tech-grid" data-tech="powerautomate n8n ai kpis"></ul>
-        </div>
-        <div class="tech-group">
-          <h3 data-i18n="stack.g3">CRM &amp; Gestão Corporativa</h3>
-          <ul class="tech-grid" data-tech="salesfoco indecx adobecommerce sharepoint"></ul>
-        </div>
-        <div class="tech-group">
-          <h3 data-i18n="stack.g4">Idiomas</h3>
-          <ul class="tech-grid" data-tech="lang_es lang_pt lang_en lang_zh"></ul>
+    <!-- CASE 01 (BRANCO — SPLIT 50/50): FATOS RELEVANTES CVM -->
+    <section class="case-board light">
+      <div class="container">
+        <div class="case-split reveal">
+          <a class="case-media contain-cvm" href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener">
+            <img src="assets/projects/cvm-fatos.png" alt="Tela oficial do app Fatos Relevantes CVM — 36.460 documentos, 4.486 fatos relevantes, 684 empresas e Gemini 3.1" loading="lazy" />
+            <span class="media-corner tl" data-i18n="p_cvm.corner1">WEB APP · CF TECH</span>
+            <span class="media-corner br" data-i18n="p_cvm.corner2">APP AO VIVO ↗</span>
+          </a>
+
+          <div class="case-info">
+            <div class="case-info-top">
+              <div>
+                <p class="case-kicker" data-i18n="p_cvm.kicker">01 · CF TECH · MERCADO DE CAPITAIS</p>
+                <h3 data-i18n="p_cvm.title">Fatos Relevantes CVM</h3>
+              </div>
+              <span class="case-year">2026 //</span>
+            </div>
+
+            <div class="case-info-bottom">
+              <p class="case-desc" data-i18n="p_cvm.desc">Aplicação web desenvolvida na CF TECH (Ceará Finance) para consulta e síntese executiva de Fatos Relevantes da CVM com IA (Gemini) — cobrindo 36.460 documentos oficiais, 4.486 eventos relevantes e 684 empresas listadas na B3.</p>
+              <ul class="case-specs">
+                <li>Python</li>
+                <li data-i18n="spec.ai">IA · Gemini</li>
+                <li>Dados CVM / B3</li>
+                <li>Web App</li>
+              </ul>
+              <div class="case-btns">
+                <a class="btn btn-dark" href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener" data-i18n="projects.openApp">Abrir App ↗</a>
+                <button type="button" class="btn btn-outline" data-case="cvm" data-i18n="projects.caseBtn">Ver Detalhes</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- FAIXA DISCRETA: MENTORIAS, AULAS & MATERIAIS (CATÁLOGO WHATSAPP) -->
-    <section class="catalog-strip reveal" id="mentorias" aria-label="Mentorias, Aulas e Materiais">
-      <div class="catalog-inner">
-        <div class="catalog-head">
-          <p class="catalog-kicker" data-i18n="cat.kicker">Mentorias, Aulas &amp; Materiais</p>
+    <!-- CASE 02 (PRETO — SPLIT 50/50): EFEITO ELEITORAL NA B3 -->
+    <section class="case-board dark">
+      <div class="container">
+        <div class="case-split reveal">
+          <a class="case-media b3-frame" href="estudos/eleicoes-b3.html" target="_blank" rel="noopener">
+            <img src="assets/projects/b3-quant.jpg" alt="Jack Rodriguez no púlpito da B3 — Estudo Quantitativo Eleições Presidenciais 1994–2026" loading="lazy" />
+            <span class="media-corner tl" data-i18n="p_b3.corner1">ESTUDO QUANTITATIVO</span>
+            <span class="media-corner br" data-i18n="p_b3.corner2">13 SLIDES · B3 ↗</span>
+          </a>
+
+          <div class="case-info">
+            <div class="case-info-top">
+              <div>
+                <p class="case-kicker" data-i18n="p_b3.kicker">02 · ESTUDO DE EVENTO · B3 (1994–2026)</p>
+                <h3 data-i18n="p_b3.title">Efeito Eleitoral na B3</h3>
+              </div>
+              <span class="case-year">2026 //</span>
+            </div>
+
+            <div class="case-info-bottom">
+              <p class="case-desc" data-i18n="p_b3.desc">Estudo quantitativo em 13 slides analisando todos os 9 pleitos presidenciais do Plano Real (1994–2026): trajetórias do Ibovespa pós-1º e 2º turno, benchmark contra 24 outubros neutros, efeito Volatility Crush e teste estatístico de Welch.</p>
+              <ul class="case-specs">
+                <li>Python</li>
+                <li>RStudio</li>
+                <li data-i18n="tool.excel">Excel Avançado</li>
+                <li>Econometria</li>
+              </ul>
+              <div class="case-btns">
+                <a class="btn btn-light" href="estudos/eleicoes-b3.html" target="_blank" rel="noopener" data-i18n="projects.readStudy">Ler Estudo (13 Slides) ↗</a>
+                <button type="button" class="btn btn-outline-light" data-case="eleicoes" data-i18n="projects.caseBtn">Ver Detalhes</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. CONTEÚDO & MÍDIA — BANNER BRANCO + VITRINE 3 COLUNAS (03–05) -->
+    <div class="section-banner light" id="midia">
+      <div class="container">
+        <div class="banner-inner reveal">
+          <div class="banner-left">
+            <span class="banner-ghost" aria-hidden="true">02</span>
+            <div class="banner-titles">
+              <p data-i18n="sec2.kicker">//COMUNICAÇÃO · CANAIS AUTORAIS</p>
+              <h2 data-i18n="sec2.title">Conteúdo &amp; Mídia</h2>
+            </div>
+          </div>
+          <span class="banner-arrow" aria-hidden="true">↗</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="media-board">
+      <div class="container">
+        <div class="media-grid">
+          <!-- 03: Spotify -->
+          <article class="media-card reveal">
+            <a class="media-thumb spotify" href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">
+              <img src="assets/projects/ceteris-paribus.jpg" alt="Capa oficial do Podcast de Economia Ceteris Paribus" loading="lazy" />
+            </a>
+            <div class="media-body">
+              <p class="media-num" data-i18n="p_sp.kicker">03 · SPOTIFY · PODCAST</p>
+              <h3>Ceteris Paribus</h3>
+              <p class="media-sub" data-i18n="p_sp.cat">Tudo mais constante, só que não.</p>
+              <p class="media-desc" data-i18n="p_sp.desc">Podcast autoral no Spotify dedicado a economia, investimentos, mercado financeiro e grandes nomes como Warren Buffett, conectando teoria econômica ao mundo real.</p>
+              <a class="media-link" href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">
+                <span data-i18n="p_sp.cta">Ouvir no Spotify</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04: YouTube -->
+          <article class="media-card reveal">
+            <a class="media-thumb youtube" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">
+              <img src="assets/projects/youtube-channel.jpg" alt="Canal do YouTube Jack Rodriguez (@jackrodriguez393)" loading="lazy" />
+            </a>
+            <div class="media-body">
+              <p class="media-num">04 · YOUTUBE · @JACKRODRIGUEZ393</p>
+              <h3 data-i18n="p_yt.title">Canal Jack Rodriguez</h3>
+              <p class="media-sub" data-i18n="p_yt.cat">Cenário Econômico · SELIC &amp; IPCA · Estrangeiro no Brasil</p>
+              <p class="media-desc" data-i18n="p_yt.desc">Canal onde compartilho minha trajetória real como estrangeiro construindo vida acadêmica no Brasil (ENEM e UFC) junto com análises sobre SELIC, IPCA e cenário econômico.</p>
+              <a class="media-link" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">
+                <span data-i18n="p_yt.cta">Ver no YouTube</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05: Instagram -->
+          <article class="media-card reveal">
+            <a class="media-thumb instagram" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">
+              <img src="assets/projects/instagram-jack.jpg" alt="Perfil do Instagram Jack Economist (@jackrj090603)" loading="lazy" />
+            </a>
+            <div class="media-body">
+              <p class="media-num">05 · INSTAGRAM · @JACKRJ090603</p>
+              <h3>Jack Economist</h3>
+              <p class="media-sub" data-i18n="p_ig.cat">Investimentos · Livros · ENEM &amp; Pesquisas</p>
+              <p class="media-desc" data-i18n="p_ig.desc">Perfil voltado à divulgação de investimentos, mercado financeiro, leituras recomendadas, pesquisas e bastidores da graduação em Ciências Econômicas na UFC.</p>
+              <a class="media-link" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">
+                <span data-i18n="p_ig.cta">Abrir Instagram</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. FAIXA DISCRETA: MENTORIAS, AULAS & MATERIAIS (WHATSAPP) -->
+    <section class="catalog-board" id="mentorias" aria-label="Mentorias, Aulas e Materiais">
+      <div class="container">
+        <div class="catalog-top reveal">
+          <p class="catalog-kicker" data-i18n="cat.kicker">//MENTORIAS, AULAS &amp; MATERIAIS</p>
           <p class="catalog-sub" data-i18n="cat.sub">Também ofereço orientações individuais, aulas de idiomas e planilha financeira gratuita pelo WhatsApp.</p>
         </div>
-        <div class="catalog-chips">
-          <a class="cat-chip free" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Gostaria%20da%20Planilha%20Financeira%20Pessoal." target="_blank" rel="noopener">
+        <div class="catalog-list reveal">
+          <a class="cat-item free" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20da%20Planilha%20Financeira%20Pessoal%20gratuita." target="_blank" rel="noopener">
             <span data-i18n="cat.i1">Planilha Financeira Pessoal</span><em data-i18n="cat.free">Gratuita</em>
           </a>
-          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20em%20Introdu%C3%A7%C3%A3o%20%C3%A0%20Bolsa%20e%20Investimentos." target="_blank" rel="noopener">
+          <a class="cat-item" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20em%20Introdu%C3%A7%C3%A3o%20%C3%A0%20Bolsa%20de%20Valores%20e%20Investimentos." target="_blank" rel="noopener">
             <span data-i18n="cat.i2">Introdução à Bolsa &amp; Investimentos</span><em>R$ 35</em>
           </a>
-          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20no%20Planejamento%20para%20Vestibulares%20e%20ENEM." target="_blank" rel="noopener">
+          <a class="cat-item" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20no%20Planejamento%20de%20Estudos%20para%20Vestibulares." target="_blank" rel="noopener">
             <span data-i18n="cat.i3">Planejamento p/ Vestibulares &amp; ENEM</span><em>R$ 35</em>
           </a>
-          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20no%20Guia%20de%20Estudos%20e%20Vida%20Universit%C3%A1ria%20no%20Brasil." target="_blank" rel="noopener">
+          <a class="cat-item" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20no%20Guia%20de%20Estudos%20e%20Vida%20Universit%C3%A1ria%20no%20Brasil." target="_blank" rel="noopener">
             <span data-i18n="cat.i4">Guia Universitário no Brasil</span><em>R$ 35</em>
           </a>
-          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20na%20Orienta%C3%A7%C3%A3o%20para%20Morar%20e%20Estudar%20no%20Brasil." target="_blank" rel="noopener">
+          <a class="cat-item" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20na%20Orienta%C3%A7%C3%A3o%20Inicial%20para%20Morar%20no%20Brasil." target="_blank" rel="noopener">
             <span data-i18n="cat.i5">Orientação: Morar no Brasil</span><em>R$ 40</em>
           </a>
-          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20nas%20aulas%20de%20Portugu%C3%AAs%20para%20Estrangeiros." target="_blank" rel="noopener">
+          <a class="cat-item" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20nas%20aulas%20de%20Portugu%C3%AAs%20para%20Estrangeiros." target="_blank" rel="noopener">
             <span data-i18n="cat.i6">Português p/ Estrangeiros</span><em>R$ 30</em>
           </a>
-          <a class="cat-chip" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20nas%20aulas%20de%20Espanhol%20com%20Falante%20Nativo." target="_blank" rel="noopener">
+          <a class="cat-item" href="https://wa.me/5585999959953?text=Ol%C3%A1%20Jack!%20Tenho%20interesse%20em%20aprender%20Espanhol%20com%20voc%C3%AA." target="_blank" rel="noopener">
             <span data-i18n="cat.i7">Espanhol com Nativo</span><em>R$ 30</em>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- CONTATO -->
-    <section class="contact" id="contato">
-      <h2 class="contact-title reveal" data-i18n="contact.title">Contato</h2>
-      <p class="contact-motto reveal" data-i18n="contact.motto">“Meu objetivo não é simplesmente chegar longe — é construir uma trajetória da qual eu possa me orgulhar, sem esquecer de onde comecei.”</p>
-      <div class="contact-grid reveal">
-        <div class="contact-col">
-          <h4>Email</h4>
-          <a class="contact-value" data-email href="#"></a>
-          <h4 data-i18n="contact.phone">Telefone / WhatsApp</h4>
-          <a class="contact-value" href="https://wa.me/5585999959953" target="_blank" rel="noopener">(85) 99995-9953</a>
-          <h4 data-i18n="contact.location">Localização</h4>
-          <p class="contact-value" data-i18n="contact.city">Fortaleza - CE, Brasil</p>
+    <!-- 07. ENCERRAMENTO "OBRIGADO." & //CONTATO (PRETO ABSOLUTO) -->
+    <footer class="closing-board" id="contato">
+      <div class="container">
+        <div class="closing-top">
+          <span>PORTAFOLIO</span>
+          <span data-i18n="closing.right">COMERCIAL, NEGÓCIOS &amp; DADOS</span>
         </div>
-        <div class="contact-col">
-          <h4 data-i18n="contact.direct">Social &amp; Links</h4>
-          <a class="arrow-link" href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="arrow-link" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">Instagram</a>
-          <a class="arrow-link" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">YouTube</a>
-          <a class="arrow-link" href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">Spotify · Ceteris Paribus</a>
-          <a class="arrow-link" href="cv.html" target="_blank" rel="noopener" data-i18n="contact.cv">Currículo (PDF / Web)</a>
-        </div>
-        <div class="contact-col signature">
-          <div class="cuy-seal" title="Cuy Imperador Inca · Lima, Peru">
-            <img src="assets/cuy-inca-3d.jpg" alt="Mascote 3D Cuy Imperador Inca representando as raízes peruanas de Jack Rodriguez" loading="lazy" />
-            <div class="cuy-seal-copy">
-              <span class="cuy-kicker" data-i18n="cuy.kicker">Lima, Peru · Mascote</span>
-              <strong data-i18n="cuy.title">Cuy Imperador Inca</strong>
-              <span class="cuy-sub" data-i18n="cuy.sub">Raízes andinas, visão global.</span>
+
+        <h2 class="closing-hero reveal" data-i18n="closing.thanks">Obrigado.</h2>
+        <p class="closing-motto reveal" data-i18n="contact.motto">“Meu objetivo não é simplesmente chegar longe — é construir uma trajetória da qual eu possa me orgulhar, sem esquecer de onde comecei.”</p>
+
+        <div class="contact-table reveal">
+          <div class="cv-label" data-i18n="closing.contact">//CONTATO</div>
+
+          <div class="contact-block">
+            <div class="contact-line">
+              <b>E:</b>
+              <a href="mailto:jackrj090603@gmail.com">jackrj090603@gmail.com</a>
+            </div>
+            <div class="contact-line">
+              <b>T:</b>
+              <a href="https://wa.me/5585999959953" target="_blank" rel="noopener">(85) 99995-9953 · WhatsApp ↗</a>
+            </div>
+            <div class="contact-line">
+              <b>L:</b>
+              <span data-i18n="contact.city">Fortaleza – CE, Brasil</span>
             </div>
           </div>
-          <p class="sig-by" data-i18n="footer.by">Portfólio de</p>
-          <p class="sig-name">Jack Gregori Rodriguez</p>
-          <p class="copy">© 2026</p>
+
+          <div class="contact-block">
+            <div class="contact-line">
+              <b>IN:</b>
+              <a href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            </div>
+            <div class="contact-line">
+              <b>IG:</b>
+              <a href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">@jackrj090603 ↗</a>
+            </div>
+            <div class="contact-line">
+              <b>CV:</b>
+              <a href="cv.html" target="_blank" rel="noopener" data-i18n="contact.cv">Currículo Executivo (PDF / Web) ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-colophon">
+          <span>// 2026 //</span>
+          <span>JACK GREGORI RODRIGUEZ</span>
+          <span class="peru-bar">
+            <span class="peru-flag" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span data-i18n="hero.origin">LIMA, PERU → FORTALEZA, BRASIL</span>
+          </span>
         </div>
       </div>
-      <!-- Crédito exigido pela licença CC BY 4.0 do modelo 3D: discreto, abre ao clicar -->
-      <details class="credit">
-        <summary data-i18n="footer.credits">Créditos</summary>
-        <p>
-          <span data-i18n="footer.model">Modelo 3D</span>:
-          <a href="https://sketchfab.com/3d-models/boneco-2dd8e66fe41f4a5090a35cdb320b89bf" target="_blank" rel="noopener">“BONECO”</a>
-          <span data-i18n="footer.byAuthor">por</span>
-          <a href="https://sketchfab.com/dapenha" target="_blank" rel="noopener">DAPENHA</a>
-          (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>),
-          <span data-i18n="footer.modified">modificado</span>
-        </p>
-      </details>
-    </section>
+    </footer>
   </main>
 
-  <aside class="socials">
-    <a href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4z"/></svg>
-    </a>
-    <a href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener" aria-label="Instagram">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg>
-    </a>
-    <a href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener" aria-label="YouTube">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><polygon points="10,9.2 15.6,12 10,14.8" fill="currentColor" stroke="none"/></svg>
-    </a>
-    <a href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener" aria-label="Spotify — Podcast Ceteris Paribus">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 9.8c3.2-.9 6.6-.6 9.3.8"/><path d="M8.3 12.8c2.6-.7 5.3-.4 7.5.7"/><path d="M9.1 15.6c2-.5 4.1-.3 5.8.5"/></svg>
-    </a>
-  </aside>
-
-  <!-- Modal de detalhes dos cases dos projetos -->
+  <!-- MODAL DE DETALHES DOS CASES (CVM & B3) -->
   <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseTitle" hidden>
     <div class="case-backdrop" data-close-case></div>
     <div class="case-panel">
       <button type="button" class="case-close" data-close-case aria-label="Fechar">✕</button>
-      <p class="case-kicker" id="caseKicker"></p>
-      <h3 class="case-title" id="caseTitle"></h3>
-      <div class="case-grid">
+      <p class="case-modal-kicker" id="caseKicker"></p>
+      <h3 class="case-modal-title" id="caseTitle"></h3>
+      <div class="case-modal-body">
         <div class="case-block">
-          <h4 data-i18n="case.context">Contexto &amp; Desafio</h4>
+          <h4 data-i18n="case.context">//Contexto &amp; Desafio</h4>
           <p id="caseContext"></p>
         </div>
         <div class="case-block">
-          <h4 data-i18n="case.action">Atuação &amp; Metodologia</h4>
+          <h4 data-i18n="case.action">//Atuação &amp; Metodologia</h4>
           <ul id="caseActions"></ul>
         </div>
         <div class="case-block">
-          <h4 data-i18n="case.deliverables">Entregáveis &amp; Competências</h4>
-          <ul class="tags" id="caseTags"></ul>
+          <h4 data-i18n="case.deliverables">//Entregáveis &amp; Competências</h4>
+          <ul class="case-specs" id="caseTags"></ul>
         </div>
       </div>
-      <div class="case-foot">
-        <a class="btn-primary" href="cv.html" target="_blank" rel="noopener" data-i18n="hero.cvBtn">Ver Currículo ↗</a>
-        <a class="btn-ghost" href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <div class="case-modal-foot">
+        <a class="btn btn-dark" href="cv.html" target="_blank" rel="noopener" data-i18n="hero.cvBtn">Ver Currículo ↗</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
   </div>
 
-  <!-- Cortina da troca de idioma -->
-  <div class="lang-curtain" aria-hidden="true"><span></span></div>
-
-  <script type="module" src="js/main.js"></script>
-  <script type="module" src="js/sections.js"></script>
+  <script type="module" src="js/editorial.js"></script>
 </body>
 </html>

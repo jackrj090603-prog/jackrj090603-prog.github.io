@@ -1,0 +1,1564 @@
+/* =========================================================================
+   Jack Gregori Rodriguez — Portfólio Editorial 2026
+   Inspirado em estética Swiss-Editorial de alto contraste (Branco & Preto)
+   ========================================================================= */
+
+:root {
+  --white: #ffffff;
+  --paper: #f6f6f4;
+  --black: #08090c;
+  --surface: #111318;
+  --ink: #0b0d12;
+  --ink-muted: #5a606e;
+  --ink-ghost: #d4d6dc;
+  --light: #f5f6f8;
+  --light-muted: #8b92a1;
+  --light-ghost: #1c202a;
+  --rule-light: #e5e7eb;
+  --rule-dark: #20242e;
+  --accent-blue: #1d4ed8;
+  --accent-sky: #3b82f6;
+  --accent-emerald: #10b981;
+  --accent-amber: #d97706;
+  --accent-crimson: #dc2626;
+  --gutter: clamp(20px, 5vw, 64px);
+  --maxw: 1320px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--white);
+  color: var(--ink);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--white);
+  color: var(--ink);
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+/* ---------- Topbar arquitetônica ---------- */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 0 var(--gutter);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--rule-light);
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.brand-mark span {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  letter-spacing: 0.08em;
+}
+
+.topnav {
+  display: flex;
+  align-items: center;
+  gap: 1.9rem;
+}
+
+.topnav a {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  position: relative;
+  padding-bottom: 3px;
+  transition: color 0.2s ease;
+}
+
+.topnav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.topnav a:hover,
+.topnav a.active {
+  color: var(--ink);
+}
+
+.topnav a:hover::after,
+.topnav a.active::after {
+  transform: scaleX(1);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.top-cv {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.top-cv:hover {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--rule-light);
+  background: var(--paper);
+}
+
+.lang-switch button {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.42rem 0.6rem;
+  color: var(--ink-muted);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch button.active {
+  background: var(--ink);
+  color: var(--white);
+}
+
+/* ---------- 01. HERO EDITORIAL (Branco Puro — "Porta [Foto] folio") ---------- */
+.hero-board {
+  background: var(--white);
+  color: var(--ink);
+  padding: calc(68px + clamp(2rem, 4.5vh, 3.6rem)) 0 clamp(2.5rem, 5vh, 4rem);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.hero-meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--rule-light);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.peru-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.peru-flag {
+  display: inline-flex;
+  width: 18px;
+  height: 11px;
+  border: 1px solid rgba(11, 13, 18, 0.18);
+  flex-shrink: 0;
+}
+
+.peru-flag i {
+  flex: 1;
+  display: block;
+}
+
+.peru-flag i:first-child,
+.peru-flag i:last-child {
+  background: #d91023;
+}
+
+.peru-flag i:nth-child(2) {
+  background: #ffffff;
+}
+
+/* Assinatura central inspirada no Portafolio 2026: Porta [Retrato] folio */
+.hero-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(240px, 26vw, 355px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2.2rem);
+  margin: clamp(2rem, 4.5vh, 3.8rem) 0;
+}
+
+.hero-word {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.4rem, 9.2vw, 8.6rem);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+  color: var(--ink);
+  user-select: none;
+}
+
+.hero-word.left {
+  text-align: right;
+}
+
+.hero-word.right {
+  text-align: left;
+}
+
+.hero-portrait-frame {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  overflow: hidden;
+  background: #071329;
+  border: 1px solid var(--ink);
+}
+
+.hero-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+  filter: contrast(1.06) saturate(0.95);
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+}
+
+.hero-portrait-frame:hover img {
+  transform: scale(1.03);
+  filter: contrast(1.1) saturate(1.05);
+}
+
+.portrait-tag {
+  position: absolute;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.52rem;
+  background: rgba(8, 9, 12, 0.82);
+  color: var(--white);
+  backdrop-filter: blur(6px);
+}
+
+.portrait-tag.tl {
+  top: 10px;
+  left: 10px;
+}
+
+.portrait-tag.br {
+  bottom: 10px;
+  right: 10px;
+}
+
+.hero-foot {
+  display: grid;
+  grid-template-columns: 1.2fr auto;
+  align-items: end;
+  gap: 1.5rem 2rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--rule-light);
+}
+
+.hero-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  flex-shrink: 0;
+}
+
+.hero-name-line {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(1.35rem, 2.2vw, 1.95rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.hero-name-line span {
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.78rem 1.35rem;
+  border: 1px solid var(--ink);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-dark {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.btn-dark:hover {
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+}
+
+.btn-outline:hover {
+  background: var(--ink);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-light {
+  background: var(--white);
+  color: var(--black);
+  border-color: var(--white);
+}
+
+.btn-light:hover {
+  background: var(--accent-sky);
+  border-color: var(--accent-sky);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-outline-light {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.btn-outline-light:hover {
+  background: var(--white);
+  color: var(--black);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* ---------- 02. BIO & EXECUTIVE CV BOARD (Preto Absoluto) ---------- */
+.cv-board {
+  background: var(--black);
+  color: var(--light);
+  padding: clamp(4.5rem, 9vh, 7.5rem) 0;
+}
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.34fr) minmax(0, 0.66fr);
+  gap: clamp(2.5rem, 5vw, 5.5rem);
+  align-items: start;
+}
+
+.bio-aside {
+  position: sticky;
+  top: 96px;
+}
+
+.bio-photo {
+  aspect-ratio: 4 / 4.4;
+  width: 100%;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--rule-dark);
+  margin-bottom: 1.5rem;
+}
+
+.bio-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 54%;
+  filter: grayscale(100%) contrast(1.08);
+  transition: filter 0.45s ease, transform 0.6s ease;
+}
+
+.bio-photo:hover img {
+  filter: grayscale(15%) contrast(1.04);
+  transform: scale(1.02);
+}
+
+.bio-kicker {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--light-muted);
+  margin-bottom: 0.75rem;
+}
+
+.bio-text {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: #cfd4de;
+}
+
+.bio-text strong {
+  color: var(--white);
+  font-weight: 600;
+}
+
+.bio-origin {
+  margin-top: 1.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--light-muted);
+}
+
+/* Tabela arquitetônica estilo estúdio (//EXPERIÊNCIA, //FORMAÇÃO...) */
+.cv-table {
+  display: flex;
+  flex-direction: column;
+}
+
+.cv-row {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr);
+  gap: 1.25rem 2.2rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--rule-dark);
+}
+
+.cv-row:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.cv-label {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--light-muted);
+  padding-top: 0.2rem;
+}
+
+.cv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.cv-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  gap: 0.35rem 1.5rem;
+  align-items: baseline;
+}
+
+.cv-role {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.02rem;
+  letter-spacing: -0.015em;
+  color: var(--white);
+  text-transform: uppercase;
+}
+
+.cv-meta {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  color: var(--light-muted);
+  text-align: right;
+}
+
+.cv-detail {
+  grid-column: 1 / -1;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #a6adbc;
+  margin-top: 0.15rem;
+}
+
+.cv-cols-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 2rem;
+  list-style: none;
+}
+
+.cv-cols-2 li {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  color: #d6dbe5;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cv-cols-2 li span {
+  color: var(--light-muted);
+  font-size: 0.7rem;
+}
+
+.cv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.cv-tags li {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: #e2e6ef;
+  padding: 0.4rem 0.72rem;
+  border: 1px solid var(--rule-dark);
+  background: var(--surface);
+}
+
+/* ---------- 03. CONTEÚDO — ÍNDICE 4 COLUNAS (Branco Puro) ---------- */
+.index-board {
+  background: var(--white);
+  color: var(--ink);
+  padding: clamp(4.5rem, 9vh, 7.5rem) 0;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.board-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: clamp(2rem, 4vh, 3.2rem);
+}
+
+.board-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.1rem, 4.4vw, 3.6rem);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.board-year {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.pillar-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 330px;
+  padding: 1.75rem 1.5rem 1.65rem;
+  background: var(--black);
+  color: var(--white);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pillar-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--pillar-color, var(--accent-blue));
+}
+
+.pillar-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 85% 12%, color-mix(in srgb, var(--pillar-color, var(--accent-blue)) 24%, transparent), transparent 60%);
+  pointer-events: none;
+}
+
+.pillar-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 48px -28px rgba(8, 9, 12, 0.55);
+}
+
+.pillar-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.pillar-num {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.8rem, 4vw, 3.8rem);
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  color: var(--white);
+}
+
+.pillar-arrow {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.35rem;
+  color: var(--light-muted);
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.pillar-card:hover .pillar-arrow {
+  transform: translate(3px, -3px);
+  color: var(--white);
+}
+
+.pillar-body {
+  position: relative;
+  z-index: 1;
+  margin-top: 2.5rem;
+}
+
+.pillar-body h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+.pillar-body h3 em {
+  font-style: normal;
+  color: var(--pillar-color, var(--accent-sky));
+}
+
+.pillar-body p {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #a8b0be;
+}
+
+.taxonomy-bar {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule-light);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.taxonomy-label {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.taxonomy-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.6rem;
+  list-style: none;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+/* ---------- 04. FAIXA DIVISÓRIA COM NUMERAL GIGANTE ---------- */
+.section-banner {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.8rem, 6vh, 4.5rem) 0;
+}
+
+.section-banner.dark {
+  background: var(--black);
+  color: var(--white);
+  border-bottom: 1px solid var(--rule-dark);
+}
+
+.section-banner.light {
+  background: var(--white);
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.banner-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.banner-left {
+  display: flex;
+  align-items: flex-end;
+  gap: clamp(1rem, 2.5vw, 2.4rem);
+}
+
+.banner-ghost {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(4.2rem, 9.5vw, 8.2rem);
+  line-height: 0.76;
+  letter-spacing: -0.06em;
+  user-select: none;
+}
+
+.section-banner.dark .banner-ghost {
+  color: var(--light-ghost);
+}
+
+.section-banner.light .banner-ghost {
+  color: var(--ink-ghost);
+}
+
+.banner-titles p {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.section-banner.dark .banner-titles p {
+  color: var(--light-muted);
+}
+
+.section-banner.light .banner-titles p {
+  color: var(--ink-muted);
+}
+
+.banner-titles h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.8rem, 3.6vw, 3.1rem);
+  letter-spacing: -0.035em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.banner-arrow {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 0.8;
+  opacity: 0.45;
+}
+
+/* ---------- 05. CASES ASSIMÉTRICOS 50/50 (Estilo Angel López) ---------- */
+.case-board {
+  padding: clamp(3.5rem, 7vh, 5.8rem) 0;
+}
+
+.case-board.light {
+  background: var(--white);
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.case-board.dark {
+  background: var(--black);
+  color: var(--light);
+  border-bottom: 1px solid var(--rule-dark);
+}
+
+.case-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: stretch;
+}
+
+.case-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 11;
+  width: 100%;
+  overflow: hidden;
+  background: #09090d;
+  border: 1px solid var(--rule-dark);
+}
+
+.case-board.light .case-media {
+  border-color: var(--ink);
+}
+
+.case-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.case-media:hover img {
+  transform: scale(1.03);
+}
+
+.case-media.contain-cvm {
+  background: #09090d;
+}
+
+.case-media.contain-cvm img {
+  object-fit: contain;
+  padding: 16px;
+}
+
+.case-media.b3-frame img {
+  object-position: 50% 45%;
+}
+
+.media-corner {
+  position: absolute;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.55rem;
+  background: rgba(8, 9, 12, 0.84);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.media-corner.tl {
+  top: 12px;
+  left: 12px;
+}
+
+.media-corner.br {
+  bottom: 12px;
+  right: 12px;
+}
+
+.case-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 0.35rem 0;
+}
+
+.case-info-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.case-board.dark .case-info-top {
+  border-bottom-color: var(--rule-dark);
+}
+
+.case-kicker {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.5rem;
+}
+
+.case-board.dark .case-kicker {
+  color: var(--light-muted);
+}
+
+.case-info h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.7rem, 3vw, 2.55rem);
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.case-year {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.case-board.dark .case-year {
+  color: var(--light-muted);
+}
+
+.case-info-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.case-desc {
+  font-size: 0.98rem;
+  line-height: 1.66;
+  color: var(--ink-muted);
+  max-width: 54ch;
+}
+
+.case-board.dark .case-desc {
+  color: #b5bcc9;
+}
+
+.case-specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+}
+
+.case-specs li {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.34rem 0.62rem;
+  border: 1px solid var(--rule-light);
+  color: var(--ink);
+}
+
+.case-board.dark .case-specs li {
+  border-color: var(--rule-dark);
+  color: #dce1eb;
+}
+
+.case-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.35rem;
+}
+
+/* ---------- 06. VITRINE 3 COLUNAS: MÍDIA & CONTEÚDO (03–05) ---------- */
+.media-board {
+  background: var(--white);
+  color: var(--ink);
+  padding: clamp(3.5rem, 7vh, 5.5rem) 0;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.media-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--rule-light);
+  background: var(--white);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.media-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--ink);
+  box-shadow: 0 20px 44px -28px rgba(8, 9, 12, 0.35);
+}
+
+.media-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.media-thumb.spotify {
+  background: #0b1a29;
+}
+
+.media-thumb.youtube {
+  background: #0f0f0f;
+}
+
+.media-thumb.instagram {
+  background: #0b0e12;
+}
+
+.media-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+  transition: transform 0.55s ease;
+}
+
+.media-card:hover .media-thumb img {
+  transform: scale(1.03);
+}
+
+.media-body {
+  padding: 1.4rem 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.media-num {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.45rem;
+}
+
+.media-body h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 1.32rem;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.25rem;
+}
+
+.media-sub {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  color: var(--accent-blue);
+  margin-bottom: 0.75rem;
+}
+
+.media-desc {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin-bottom: 1.35rem;
+  flex: 1;
+}
+
+.media-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--rule-light);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.media-card:hover .media-link {
+  color: var(--accent-blue);
+}
+
+/* ---------- 07. FAIXA DISCRETA: MENTORIAS, AULAS & MATERIAIS ---------- */
+.catalog-board {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(2.8rem, 5.5vh, 4rem) 0;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.catalog-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  margin-bottom: 1.35rem;
+}
+
+.catalog-kicker {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.catalog-sub {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.catalog-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.cat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.52rem 0.92rem;
+  background: var(--white);
+  border: 1px solid var(--rule-light);
+  font-size: 0.82rem;
+  color: var(--ink);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cat-item:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.cat-item em {
+  font-family: "JetBrains Mono", monospace;
+  font-style: normal;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cat-item.free {
+  border-color: var(--accent-emerald);
+}
+
+.cat-item.free em {
+  color: #059669;
+}
+
+/* ---------- 08. ENCERRAMENTO "OBRIGADO." & //CONTATO (Preto Absoluto) ---------- */
+.closing-board {
+  background: var(--black);
+  color: var(--white);
+  padding: clamp(3rem, 6vh, 4.5rem) 0 clamp(2.4rem, 4.5vh, 3.5rem);
+}
+
+.closing-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--rule-dark);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--light-muted);
+}
+
+.closing-hero {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.6rem, 12vw, 10.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+  color: var(--white);
+  margin: clamp(2rem, 5vh, 4rem) 0 clamp(1.5rem, 3.5vh, 2.5rem);
+}
+
+.closing-motto {
+  font-size: clamp(1rem, 1.45vw, 1.22rem);
+  line-height: 1.6;
+  color: #a7b0bf;
+  max-width: 62ch;
+  margin-bottom: clamp(2.5rem, 5vh, 4rem);
+}
+
+.contact-table {
+  display: grid;
+  grid-template-columns: 185px repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2.5rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--rule-dark);
+  border-bottom: 1px solid var(--rule-dark);
+}
+
+.contact-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.contact-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+}
+
+.contact-line b {
+  color: var(--light-muted);
+  font-weight: 600;
+  min-width: 24px;
+}
+
+.contact-line a,
+.contact-line span {
+  color: var(--white);
+  transition: color 0.2s ease;
+}
+
+.contact-line a:hover {
+  color: var(--accent-sky);
+}
+
+.closing-colophon {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 2rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--light-muted);
+}
+
+/* ---------- Modal de Detalhes dos Cases ---------- */
+.case-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.case-modal[hidden] {
+  display: none;
+}
+
+.case-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 9, 12, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.case-panel {
+  position: relative;
+  z-index: 1;
+  width: min(640px, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+  padding: 2.2rem 2.2rem 1.85rem;
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  box-shadow: 0 32px 80px -24px rgba(0, 0, 0, 0.6);
+}
+
+.case-close {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--rule-light);
+  color: var(--ink);
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.case-close:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+}
+
+.case-modal-kicker {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-blue);
+  margin-bottom: 0.4rem;
+}
+
+.case-modal-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+  letter-spacing: -0.03em;
+  padding-right: 2.6rem;
+}
+
+.case-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  margin-top: 1.5rem;
+}
+
+.case-block h4 {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.45rem;
+}
+
+.case-block p {
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: #363c48;
+}
+
+.case-block ul:not(.case-specs) {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.case-block ul:not(.case-specs) li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.case-block ul:not(.case-specs) li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--accent-blue);
+}
+
+.case-modal-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule-light);
+}
+
+/* ---------- Revelação sutil e madura ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- Responsivo: Tablet (<= 1060px) ---------- */
+@media (max-width: 1060px) {
+  .topnav { gap: 1.15rem; }
+  .cv-grid { grid-template-columns: 1fr; }
+  .bio-aside { position: static; display: grid; grid-template-columns: 220px 1fr; gap: 1.8rem; align-items: start; }
+  .bio-photo { margin-bottom: 0; }
+  .pillar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .case-split { grid-template-columns: 1fr; }
+  .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-table { grid-template-columns: 1fr 1fr; }
+  .contact-table .cv-label { grid-column: 1 / -1; }
+}
+
+/* ---------- Responsivo: Mobile (<= 780px) ---------- */
+@media (max-width: 780px) {
+  .topbar { height: 60px; padding: 0 16px; gap: 0.5rem; }
+  .brand-mark span { display: none; }
+  .topnav { display: none; }
+  .top-cv { padding: 0.36rem 0.65rem; font-size: 0.64rem; }
+  .lang-switch button { padding: 0.35rem 0.48rem; font-size: 0.62rem; }
+
+  .hero-board { padding-top: 78px; min-height: auto; }
+  .hero-meta-top { flex-direction: column; align-items: flex-start; gap: 0.35rem; font-size: 0.64rem; padding-bottom: 1rem; }
+
+  .hero-split {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    margin: 1.5rem 0;
+  }
+  .hero-word {
+    font-size: clamp(2.8rem, 15vw, 4.4rem);
+    text-align: left !important;
+  }
+  .hero-word.right {
+    text-align: right !important;
+  }
+  .hero-portrait-frame {
+    aspect-ratio: 4 / 4.3;
+    max-width: 100%;
+  }
+
+  .hero-foot { grid-template-columns: 1fr; gap: 1.15rem; }
+  .hero-actions { width: 100%; }
+  .hero-actions .btn { flex: 1; padding: 0.72rem 0.9rem; font-size: 0.68rem; }
+
+  .bio-aside { grid-template-columns: 1fr; gap: 1.25rem; }
+  .bio-photo { max-width: 240px; }
+
+  .cv-row { grid-template-columns: 1fr; gap: 0.9rem; padding: 1.5rem 0; }
+  .cv-item { grid-template-columns: 1fr; gap: 0.2rem; }
+  .cv-meta { text-align: left; }
+  .cv-cols-2 { grid-template-columns: 1fr; }
+
+  .pillar-grid { grid-template-columns: 1fr; }
+  .pillar-card { min-height: 220px; }
+
+  .banner-inner { align-items: center; }
+  .banner-ghost { font-size: 3.4rem; }
+  .banner-arrow { display: none; }
+
+  .case-info-top { flex-direction: column; gap: 0.35rem; }
+  .case-btns .btn { flex: 1; }
+
+  .media-grid { grid-template-columns: 1fr; }
+
+  .cat-item {
+    width: 100%;
+    justify-content: space-between;
+    padding: 0.62rem 0.85rem;
+  }
+
+  .closing-top { flex-direction: column; align-items: flex-start; gap: 0.3rem; font-size: 0.64rem; }
+  .contact-table { grid-template-columns: 1fr; gap: 1.1rem; }
+  .closing-colophon { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+
+  .case-panel { padding: 1.45rem 1.25rem 1.35rem; }
+}
