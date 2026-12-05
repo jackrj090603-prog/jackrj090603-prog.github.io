@@ -562,7 +562,7 @@ button {
 
 .cv-item {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 0.35rem 1.5rem;
   align-items: baseline;
 }
@@ -581,6 +581,7 @@ button {
   font-size: 0.74rem;
   color: var(--light-muted);
   text-align: right;
+  white-space: nowrap;
 }
 
 .cv-detail {
@@ -1535,7 +1536,7 @@ button {
 
   .cv-row { grid-template-columns: 1fr; gap: 0.9rem; padding: 1.5rem 0; }
   .cv-item { grid-template-columns: 1fr; gap: 0.2rem; }
-  .cv-meta { text-align: left; }
+  .cv-meta { text-align: left; white-space: normal; }
   .cv-cols-2 { grid-template-columns: 1fr; }
 
   .pillar-grid { grid-template-columns: 1fr; }

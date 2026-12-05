@@ -496,7 +496,18 @@ let savedLang = 'pt';
 try { savedLang = localStorage.getItem('lang') || 'pt'; } catch {}
 applyLang(savedLang);
 
-/* ---------- Revelação sutil no scroll ---------- */
+/* ---------- Revelação sutil no scroll (sem deixar blocos ocultos em saltos rápidos) ---------- */
+const revealEls = [...document.querySelectorAll('.reveal')];
+
+function revealVisibleAndAbove() {
+  const cutoff = window.innerHeight * 0.98;
+  for (const el of revealEls) {
+    if (!el.classList.contains('in') && el.getBoundingClientRect().top <= cutoff) {
+      el.classList.add('in');
+    }
+  }
+}
+
 const revealObserver = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     if (entry.isIntersecting) {
@@ -504,9 +515,11 @@ const revealObserver = new IntersectionObserver((entries) => {
       revealObserver.unobserve(entry.target);
     }
   }
-}, { threshold: 0.12 });
+}, { threshold: 0.02 });
 
-document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+revealEls.forEach((el) => revealObserver.observe(el));
+window.addEventListener('scroll', revealVisibleAndAbove, { passive: true });
+revealVisibleAndAbove();
 
 /* ---------- Destaque da seção ativa na topbar ---------- */
 const navLinks = [...document.querySelectorAll('.topnav a')];
