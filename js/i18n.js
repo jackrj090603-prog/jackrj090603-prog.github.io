@@ -139,6 +139,7 @@ export const I18N = {
     'contact.motto': '“Meu objetivo não é simplesmente chegar longe — é construir uma trajetória da qual eu possa me orgulhar, sem esquecer de onde comecei.”',
     'contact.phone': 'Telefone / WhatsApp', 'contact.location': 'Localização', 'contact.city': 'Fortaleza - CE, Brasil',
     'contact.direct': 'Social & Links', 'contact.cv': 'Currículo (PDF)',
+    'cuy.kicker': 'Lima, Peru · Mascote', 'cuy.title': 'Cuy Imperador Inca', 'cuy.sub': 'Raízes andinas, visão global.',
     'footer.by': 'Portfólio de', 'footer.credits': 'Créditos', 'footer.model': 'Modelo 3D', 'footer.byAuthor': 'por', 'footer.modified': 'modificado',
   },
 
@@ -271,6 +272,7 @@ export const I18N = {
     'contact.motto': '“My goal isn’t simply to go far — it’s to build a journey I can be proud of, without ever forgetting where I started.”',
     'contact.phone': 'Phone / WhatsApp', 'contact.location': 'Location', 'contact.city': 'Fortaleza - CE, Brazil',
     'contact.direct': 'Social & Links', 'contact.cv': 'Resume (PDF)',
+    'cuy.kicker': 'Lima, Peru · Mascot', 'cuy.title': 'Inca Emperor Cuy', 'cuy.sub': 'Andean roots, global outlook.',
     'footer.by': 'Portfolio of', 'footer.credits': 'Credits', 'footer.model': '3D model', 'footer.byAuthor': 'by', 'footer.modified': 'modified',
   },
 
@@ -403,6 +405,7 @@ export const I18N = {
     'contact.motto': '“Mi objetivo no es simplemente llegar lejos — es construir una trayectoria de la cual pueda sentirme orgulloso, sin olvidar dónde empecé.”',
     'contact.phone': 'Teléfono / WhatsApp', 'contact.location': 'Ubicación', 'contact.city': 'Fortaleza - CE, Brasil',
     'contact.direct': 'Redes y Enlaces', 'contact.cv': 'Currículum (PDF)',
+    'cuy.kicker': 'Lima, Perú · Mascota', 'cuy.title': 'Cuy Emperador Inca', 'cuy.sub': 'Raíces andinas, visión global.',
     'footer.by': 'Portafolio de', 'footer.credits': 'Créditos', 'footer.model': 'Modelo 3D', 'footer.byAuthor': 'por', 'footer.modified': 'modificado',
   },
 };

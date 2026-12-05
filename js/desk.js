@@ -138,6 +138,217 @@ function floorGlow() {
   return mesh;
 }
 
+function makeAndeanCapeTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256; c.height = 256;
+  const ctx = c.getContext('2d');
+  const bands = [
+    { y: 0, h: 28, col: '#0f2347' },
+    { y: 28, h: 12, col: '#ffd479' },
+    { y: 40, h: 36, col: '#c81e32' },
+    { y: 76, h: 16, col: '#f6efe4' },
+    { y: 92, h: 24, col: '#1b6d6b' },
+    { y: 116, h: 32, col: '#0f2347' },
+    { y: 148, h: 14, col: '#ffd479' },
+    { y: 162, h: 38, col: '#c81e32' },
+    { y: 200, h: 18, col: '#38d9a9' },
+    { y: 218, h: 38, col: '#13264a' },
+  ];
+  bands.forEach((b) => { ctx.fillStyle = b.col; ctx.fillRect(0, b.y, 256, b.h); });
+  // Padrão geométrico andino (losangos / chacana simplificada)
+  for (let row of [58, 132, 181]) {
+    for (let x = 8; x < 256; x += 24) {
+      ctx.fillStyle = row === 132 ? '#ffd479' : '#f6efe4';
+      ctx.beginPath();
+      ctx.moveTo(x + 8, row - 8);
+      ctx.lineTo(x + 16, row);
+      ctx.lineTo(x + 8, row + 8);
+      ctx.lineTo(x, row);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = row === 132 ? '#c81e32' : '#0f2347';
+      ctx.fillRect(x + 6, row - 2, 4, 4);
+    }
+  }
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  return tex;
+}
+
+// Mascote 3D: Cuy Imperador Inca em cima da mesa do Jack (identidade peruana!)
+function buildIncaCuy() {
+  const root = new THREE.Group();
+
+  const whiteFur = new THREE.MeshStandardMaterial({ color: 0xf7f2e9, roughness: 0.78 });
+  const caramelFur = new THREE.MeshStandardMaterial({ color: 0xc6783c, roughness: 0.76 });
+  const tunicMat = new THREE.MeshStandardMaterial({ color: 0x261816, roughness: 0.72 });
+  const goldMat = new THREE.MeshStandardMaterial({ color: 0xf2be3c, roughness: 0.28, metalness: 0.76 });
+  const woodMat = new THREE.MeshStandardMaterial({ color: 0x8f552b, roughness: 0.55 });
+  const noseMat = new THREE.MeshStandardMaterial({ color: 0xe78a99, roughness: 0.45 });
+  const eyeMat = new THREE.MeshStandardMaterial({ color: 0x0b0e14, roughness: 0.12, metalness: 0.1 });
+  const featherMat = new THREE.MeshStandardMaterial({ color: 0xfafcff, roughness: 0.55 });
+  const capeMat = new THREE.MeshStandardMaterial({ map: makeAndeanCapeTexture(), roughness: 0.68, side: THREE.DoubleSide });
+  const baseMat = new THREE.MeshStandardMaterial({ color: 0x102140, roughness: 0.4, metalness: 0.35 });
+
+  // Pedestal discreto de mesa
+  const plinth = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.27, 0.04, 28), baseMat);
+  plinth.position.y = 0.02;
+  plinth.receiveShadow = plinth.castShadow = true;
+  root.add(plinth);
+  const plinthRing = new THREE.Mesh(new THREE.TorusGeometry(0.245, 0.009, 10, 32), goldMat);
+  plinthRing.rotation.x = Math.PI / 2;
+  plinthRing.position.y = 0.04;
+  root.add(plinthRing);
+
+  const bodyGroup = new THREE.Group();
+  bodyGroup.position.y = 0.04;
+  root.add(bodyGroup);
+
+  // Tronco / túnica Inca
+  const torso = new THREE.Mesh(new THREE.SphereGeometry(0.17, 22, 18), tunicMat);
+  torso.scale.set(0.95, 1.32, 0.88);
+  torso.position.y = 0.22;
+  torso.castShadow = true;
+  bodyGroup.add(torso);
+
+  // Cinto dourado + medalhão solar Inti no peito
+  const belt = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.02, 10, 28), goldMat);
+  belt.rotation.x = Math.PI / 2;
+  belt.position.y = 0.16;
+  bodyGroup.add(belt);
+
+  const medallion = new THREE.Mesh(new THREE.CylinderGeometry(0.052, 0.052, 0.015, 22), goldMat);
+  medallion.rotation.x = Math.PI / 2;
+  medallion.position.set(0, 0.29, 0.145);
+  bodyGroup.add(medallion);
+
+  // Capa andina tecida (llijlla) aberta na frente e drapeada atrás
+  const cape = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.145, 0.24, 0.36, 24, 1, true, Math.PI * 0.28, Math.PI * 1.44),
+    capeMat,
+  );
+  cape.position.set(0, 0.21, -0.01);
+  cape.castShadow = true;
+  bodyGroup.add(cape);
+
+  const capeTrim = new THREE.Mesh(new THREE.TorusGeometry(0.155, 0.016, 10, 24, Math.PI * 1.4), goldMat);
+  capeTrim.rotation.x = Math.PI / 2;
+  capeTrim.rotation.z = Math.PI * 0.8;
+  capeTrim.position.set(0, 0.37, -0.01);
+  bodyGroup.add(capeTrim);
+
+  // Patinhas
+  const pawL = new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 10), whiteFur);
+  pawL.scale.set(1.3, 0.75, 0.85);
+  pawL.position.set(-0.18, 0.28, 0.07);
+  pawL.rotation.z = 0.25;
+  bodyGroup.add(pawL);
+
+  const pawR = new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 10), caramelFur);
+  pawR.scale.set(1.1, 0.8, 0.9);
+  pawR.position.set(0.12, 0.26, 0.14);
+  bodyGroup.add(pawR);
+
+  // Cajado cerimonial Inca de madeira com detalhes em ouro
+  const staff = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.017, 0.56, 12), woodMat);
+  staff.position.set(0.13, 0.28, 0.17);
+  staff.rotation.z = 0.12;
+  staff.castShadow = true;
+  bodyGroup.add(staff);
+  for (const sy of [0.54, 0.05]) {
+    const cap = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.03, 12), goldMat);
+    cap.position.set(0.13 - (sy - 0.28) * 0.12, sy, 0.17);
+    cap.rotation.z = 0.12;
+    bodyGroup.add(cap);
+  }
+
+  // Cabeça animável do Cuy
+  const head = new THREE.Group();
+  head.position.set(0, 0.45, 0.03);
+  bodyGroup.add(head);
+
+  const skull = new THREE.Mesh(new THREE.SphereGeometry(0.155, 22, 18), whiteFur);
+  skull.scale.set(1.02, 0.92, 1.15);
+  skull.castShadow = true;
+  head.add(skull);
+
+  // Mancha caramelo característica na lateral da cabeça (como na foto!)
+  const patch = new THREE.Mesh(new THREE.SphereGeometry(0.115, 16, 14), caramelFur);
+  patch.scale.set(0.75, 0.85, 0.95);
+  patch.position.set(0.08, 0.01, -0.02);
+  head.add(patch);
+
+  // Focinho fofo + nariz rosa
+  const snout = new THREE.Mesh(new THREE.SphereGeometry(0.075, 16, 12), whiteFur);
+  snout.scale.set(1.12, 0.78, 0.95);
+  snout.position.set(0, -0.02, 0.145);
+  head.add(snout);
+
+  const nose = new THREE.Mesh(new THREE.SphereGeometry(0.024, 12, 10), noseMat);
+  nose.scale.set(1.25, 0.8, 0.8);
+  nose.position.set(0, -0.005, 0.21);
+  head.add(nose);
+
+  // Olhinhos brilhantes
+  for (const sx of [-1, 1]) {
+    const eye = new THREE.Mesh(new THREE.SphereGeometry(0.023, 12, 12), eyeMat);
+    eye.position.set(sx * 0.088, 0.028, 0.122);
+    head.add(eye);
+    const glint = new THREE.Mesh(new THREE.SphereGeometry(0.008, 8, 8), featherMat);
+    glint.position.set(sx * 0.095, 0.036, 0.14);
+    head.add(glint);
+    // Orelhas + brincos solares dourados (orejeras Incas)
+    const ear = new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 10), sx > 0 ? caramelFur : whiteFur);
+    ear.scale.set(0.45, 0.9, 0.85);
+    ear.position.set(sx * 0.15, 0.04, -0.01);
+    head.add(ear);
+    const earDisc = new THREE.Mesh(new THREE.CylinderGeometry(0.042, 0.042, 0.012, 18), goldMat);
+    earDisc.rotation.z = Math.PI / 2;
+    earDisc.position.set(sx * 0.155, -0.025, 0.02);
+    head.add(earDisc);
+  }
+
+  // Coroa dourada trançada (Mascapaycha) + emblema frontal
+  const crown = new THREE.Mesh(new THREE.TorusGeometry(0.135, 0.032, 12, 28), goldMat);
+  crown.rotation.x = Math.PI / 2 - 0.18;
+  crown.position.set(0, 0.105, -0.01);
+  crown.castShadow = true;
+  head.add(crown);
+
+  const crown2 = new THREE.Mesh(new THREE.TorusGeometry(0.128, 0.024, 10, 28), goldMat);
+  crown2.rotation.x = Math.PI / 2 - 0.18;
+  crown2.position.set(0, 0.145, -0.018);
+  head.add(crown2);
+
+  const crest = new THREE.Mesh(new THREE.CylinderGeometry(0.038, 0.038, 0.016, 18), featherMat);
+  crest.rotation.x = Math.PI / 2 - 0.18;
+  crest.position.set(0, 0.125, 0.125);
+  head.add(crest);
+  const crestDot = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.02, 14), goldMat);
+  crestDot.rotation.x = Math.PI / 2 - 0.18;
+  crestDot.position.set(0, 0.125, 0.129);
+  head.add(crestDot);
+
+  // Duas plumas brancas reais no topo da coroa
+  for (const [fx, rotZ, h] of [[-0.028, 0.18, 0.19], [0.035, -0.24, 0.16]]) {
+    const feather = new THREE.Mesh(new THREE.ConeGeometry(0.022, h, 8), featherMat);
+    feather.scale.set(0.45, 1, 1);
+    feather.position.set(fx, 0.23, -0.02);
+    feather.rotation.z = rotZ;
+    head.add(feather);
+  }
+
+  return {
+    root,
+    update(t) {
+      head.rotation.y = Math.sin(t * 1.15) * 0.16;
+      head.rotation.z = Math.sin(t * 0.85) * 0.05;
+      bodyGroup.scale.y = 1 + Math.sin(t * 2.1) * 0.014;
+    },
+  };
+}
+
 function buildDesk() {
   const g = new THREE.Group();
   const walnut = new THREE.MeshPhysicalMaterial({ color: 0x6b472f, roughness: 0.42, clearcoat: 0.35, clearcoatRoughness: 0.3 });
@@ -193,11 +404,18 @@ function buildDesk() {
   mouse.position.set(0.95, topY + 0.1, 0.95);
   g.add(mouse);
   const mug = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.12, 0.28, 32), new THREE.MeshPhysicalMaterial({ color: ACCENT, roughness: 0.3, clearcoat: 0.6 }));
-  mug.position.set(-1.25, topY + 0.2, 1.25);
+  mug.position.set(-1.62, topY + 0.2, 1.02);
   mug.castShadow = true;
   g.add(mug);
 
-  return { group: g, screen };
+  // Cuy Imperador Inca 3D em destaque amigável no canto esquerdo da mesa
+  const cuy = buildIncaCuy();
+  cuy.root.position.set(-1.12, topY + 0.07, 1.66);
+  cuy.root.rotation.y = -0.42;
+  cuy.root.scale.setScalar(1.18);
+  g.add(cuy.root);
+
+  return { group: g, screen, cuy };
 }
 
 export async function initDesk(canvas) {
@@ -237,7 +455,7 @@ export async function initDesk(canvas) {
   const glowFloor = floorGlow();
   scene.add(shadowFloor, glowFloor);
 
-  const { group: desk, screen } = buildDesk();
+  const { group: desk, screen, cuy } = buildDesk();
   scene.add(desk);
 
   const SEAT_Y = 0;
@@ -308,6 +526,7 @@ export async function initDesk(canvas) {
     cur.headX = damp(cur.headX, pitch * 0.7 + Math.abs(Math.sin(t * 7)) * 0.012, 6, dt);
     cur.roll = damp(cur.roll, -yaw * 0.06, 4, dt);
     rig.update(cur, t);
+    cuy.update(t);
 
     if (t - lastScreen > 0.08) { screen.draw(t); lastScreen = t; }
     renderer.render(scene, camera);

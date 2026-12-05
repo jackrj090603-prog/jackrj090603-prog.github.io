@@ -181,6 +181,18 @@ main { position: relative; z-index: 1; }
   transition: opacity 1s ease 0.4s, transform 1s cubic-bezier(.2,.7,.2,1) 0.4s;
 }
 .hero > div { filter: opacity(calc(1 - var(--hero-out, 0))); }
+.andes-horizon {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: clamp(110px, 23vh, 220px);
+  z-index: 1;
+  pointer-events: none;
+  opacity: calc(0.95 - var(--hero-out, 0) * 0.95);
+}
+:root[data-theme="light"] .andes-horizon { opacity: calc(0.42 - var(--hero-out, 0) * 0.42); }
 .scroll-hint {
   position: absolute;
   left: 50%; bottom: 2rem;
