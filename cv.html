@@ -5,19 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Currículo — Jack Gregori Rodriguez</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     @page { size: A4; margin: 12mm 14mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
-      color: #0e1b33;
-      background: #071329;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #0b0d12;
+      background: #08090c;
       min-height: 100vh;
-      padding: 24px 16px 48px;
+      padding: 28px 16px 52px;
+      -webkit-font-smoothing: antialiased;
     }
     .toolbar {
-      max-width: 820px;
-      margin: 0 auto 16px;
+      max-width: 840px;
+      margin: 0 auto 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -26,44 +30,89 @@
     }
     .toolbar a,
     .toolbar button {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 13px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 11.5px;
       font-weight: 600;
-      padding: 9px 16px;
-      border-radius: 8px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 10px 18px;
       text-decoration: none;
       cursor: pointer;
-      transition: transform 0.2s, filter 0.2s;
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
     }
     .toolbar a {
-      color: #eef4ff;
-      background: #0f2144;
-      border: 1px solid #1e3b6e;
+      color: #f5f6f8;
+      background: transparent;
+      border: 1px solid #2b303c;
+    }
+    .toolbar a:hover {
+      border-color: #ffffff;
+      color: #ffffff;
+      transform: translateY(-1px);
     }
     .toolbar button {
-      color: #071329;
-      background: #5aa8ff;
-      border: 1px solid #5aa8ff;
+      color: #08090c;
+      background: #ffffff;
+      border: 1px solid #ffffff;
     }
-    .toolbar a:hover,
-    .toolbar button:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .toolbar button:hover {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
 
     .sheet {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
-      background: #fff;
-      border-radius: 12px;
-      padding: 36px 40px;
-      box-shadow: 0 28px 70px -20px rgba(0, 0, 0, 0.55);
-      font-size: 13px;
-      line-height: 1.46;
+      background: #ffffff;
+      border: 1px solid #1c202a;
+      padding: 38px 42px;
+      box-shadow: 0 32px 80px -24px rgba(0, 0, 0, 0.72);
+      font-size: 12.8px;
+      line-height: 1.48;
     }
-    .sheet a { color: #1659b8; text-decoration: none; }
-    .sheet a:hover { text-decoration: underline; }
-    header {
-      border-bottom: 2px solid #0b244e;
-      padding-bottom: 12px;
+    .sheet a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    .sheet a:hover {
+      text-decoration: underline;
+    }
+    .top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #5a606e;
+      padding-bottom: 10px;
       margin-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .peru-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .peru-flag {
+      display: inline-flex;
+      width: 15px;
+      height: 9px;
+      border: 1px solid rgba(11, 13, 18, 0.2);
+    }
+    .peru-flag i { flex: 1; display: block; }
+    .peru-flag i:first-child,
+    .peru-flag i:last-child { background: #d91023; }
+    .peru-flag i:nth-child(2) { background: #ffffff; }
+
+    header {
+      border-bottom: 2px solid #0b0d12;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
@@ -71,79 +120,135 @@
       flex-wrap: wrap;
     }
     h1 {
-      font-size: 25px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: #071329;
-      line-height: 1.05;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: #0b0d12;
+      line-height: 1;
+      text-transform: uppercase;
     }
     .subtitle {
-      font-size: 13px;
-      color: #1659b8;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      color: #1d4ed8;
       font-weight: 600;
-      margin-top: 4px;
+      margin-top: 6px;
+      text-transform: uppercase;
     }
     .contact {
       text-align: right;
-      font-size: 11.5px;
-      color: #364968;
-      line-height: 1.5;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 10.6px;
+      color: #4b5262;
+      line-height: 1.58;
     }
     h2 {
-      font-size: 12px;
-      font-weight: 800;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: #0b244e;
-      border-bottom: 1px solid #cbd7ea;
-      padding-bottom: 3px;
-      margin: 14px 0 8px;
+      letter-spacing: 0.12em;
+      color: #0b0d12;
+      border-bottom: 1px solid #d4d6dc;
+      padding-bottom: 4px;
+      margin: 15px 0 9px;
     }
-    .summary { color: #243552; text-align: justify; }
-    .grid-2 { display: grid; grid-template-columns: 1.62fr 1fr; gap: 22px; }
-    .entry { margin-bottom: 10px; }
+    .summary {
+      color: #2b303c;
+      text-align: left;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.62fr 1fr;
+      gap: 26px;
+    }
+    .entry {
+      margin-bottom: 11px;
+    }
     .entry-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
+      gap: 10px;
     }
-    .entry-title { font-weight: 700; color: #071329; font-size: 13px; }
-    .entry-date { font-size: 11px; font-weight: 600; color: #1659b8; white-space: nowrap; }
-    .entry-sub { font-size: 11.8px; color: #435675; margin-bottom: 3px; }
-    ul { margin-left: 16px; color: #243552; }
-    li { margin-bottom: 3px; }
-    .skill-group { margin-bottom: 8px; }
-    .skill-group strong { color: #071329; display: block; font-size: 12px; }
-    .skill-group span { color: #2f4263; font-size: 11.8px; }
-    .pill-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+    .entry-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      color: #0b0d12;
+      font-size: 13px;
+      letter-spacing: -0.01em;
+    }
+    .entry-date {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 10.2px;
+      font-weight: 600;
+      color: #5a606e;
+      white-space: nowrap;
+    }
+    .entry-sub {
+      font-size: 11.6px;
+      color: #4b5262;
+      margin: 2px 0 4px;
+    }
+    ul {
+      margin-left: 15px;
+      color: #2b303c;
+    }
+    li {
+      margin-bottom: 3px;
+    }
+    .skill-group {
+      margin-bottom: 9px;
+    }
+    .skill-group strong {
+      font-family: "Space Grotesk", sans-serif;
+      color: #0b0d12;
+      display: block;
+      font-size: 11.8px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .skill-group span {
+      color: #3a404e;
+      font-size: 11.6px;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 6px;
+    }
     .pill {
-      font-size: 10.5px;
-      background: #edf3fc;
-      color: #0b244e;
-      border: 1px solid #c7d8f3;
-      border-radius: 4px;
-      padding: 2px 7px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 10px;
+      background: #f6f6f4;
+      color: #0b0d12;
+      border: 1px solid #d4d6dc;
+      padding: 3px 7px;
       font-weight: 600;
     }
     @media (max-width: 720px) {
       .sheet { padding: 22px 18px; }
-      .grid-2 { grid-template-columns: 1fr; gap: 8px; }
+      .grid-2 { grid-template-columns: 1fr; gap: 10px; }
       .contact { text-align: left; }
+      .entry-head { flex-direction: column; gap: 2px; }
     }
     @media print {
-      body { background: #fff; padding: 0; }
+      body { background: #ffffff; padding: 0; }
       .toolbar { display: none; }
       .sheet {
         max-width: none;
-        border-radius: 0;
+        border: 0;
         padding: 0;
         box-shadow: none;
-        font-size: 9.2pt;
-        line-height: 1.4;
+        font-size: 9pt;
+        line-height: 1.38;
       }
+      .top-meta { margin-bottom: 8px; padding-bottom: 6px; }
       h1 { font-size: 19pt; }
-      h2 { font-size: 9pt; margin: 10px 0 5px; }
+      h2 { font-size: 8.5pt; margin: 10px 0 5px; }
       .entry { margin-bottom: 6px; }
     }
   </style>
@@ -155,30 +260,38 @@
   </div>
 
   <main class="sheet">
+    <div class="top-meta">
+      <span class="peru-inline">
+        <span class="peru-flag" aria-hidden="true"><i></i><i></i><i></i></span>
+        LIMA, PERU → FORTALEZA, BRASIL
+      </span>
+      <span>CURRÍCULO EXECUTIVO // 2026</span>
+    </div>
+
     <header>
       <div>
-        <h1>JACK GREGORI RODRIGUEZ</h1>
+        <h1>Jack Gregori Rodriguez</h1>
         <div class="subtitle">Ciências Econômicas (UFC · FEAAC) · Comercial, Gestão de Clientes &amp; Dados</div>
       </div>
       <div class="contact">
-        Fortaleza – CE | Peruano (Lima) residente no Brasil<br />
-        (85) 99995-9953 · <a href="mailto:jackrj090603@gmail.com">jackrj090603@gmail.com</a><br />
+        Fortaleza – CE · (85) 99995-9953<br />
+        <a href="mailto:jackrj090603@gmail.com">jackrj090603@gmail.com</a><br />
         <a href="https://jackrj090603-prog.github.io/" target="_blank" rel="noopener">jackrj090603-prog.github.io</a> · <a href="https://www.linkedin.com/in/jack-gregori-rodriguez-cachi-626b1b231/" target="_blank" rel="noopener">LinkedIn</a><br />
-        Podcast: <a href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">Ceteris Paribus (Spotify)</a> · <a href="https://linktr.ee/jackrj0906037" target="_blank" rel="noopener">Linktree</a>
+        <a href="https://open.spotify.com/show/200fCJ3kW1DobOooVmWevL" target="_blank" rel="noopener">Podcast Ceteris Paribus</a> · <a href="https://linktr.ee/jackrj0906037" target="_blank" rel="noopener">Linktree</a>
       </div>
     </header>
 
     <section>
-      <h2>Objetivo &amp; Resumo Profissional</h2>
+      <h2>//Objetivo &amp; Resumo Profissional</h2>
       <p class="summary">
-        Estudante de Ciências Econômicas na <strong>UFC (FEAAC · Noturno)</strong>, natural de Lima (Peru) e residente no Brasil, com foco em construir carreira na <strong>Área Comercial, Relacionamento e Negócios</strong>. Experiência prática em gestão de clientes, atendimento consultivo, negociação, indicadores de experiência (NPS/CSAT), dashboards gerenciais, CRM e automação de processos no SEBRAE CE e AIESEC, somada à sólida base em Economia e Mercado Financeiro. Utilizo Power BI, Excel Avançado, Python, Power Automate, n8n e IA aplicada como diferencial competitivo para gerar eficiência comercial e melhores resultados.
+        Estudante de Ciências Econômicas na <strong>UFC (FEAAC · Noturno)</strong>, natural de Lima (Peru) e residente no Brasil, com foco em construir carreira na <strong>Área Comercial, Relacionamento e Negócios</strong>. Experiência prática em gestão de clientes, atendimento consultivo, negociação, indicadores de experiência (NPS/CSAT), dashboards gerenciais, CRM e automação de processos no SEBRAE CE e AIESEC, somada à sólida base em Economia e Mercado Financeiro. Utilizo Power BI, Excel Avançado, Python, Power Automate, n8n e IA aplicada como diferencial competitivo para gerar eficiência comercial e resultados.
       </p>
     </section>
 
     <div class="grid-2">
       <div>
         <section>
-          <h2>Experiência Profissional</h2>
+          <h2>//Experiência Profissional</h2>
 
           <div class="entry">
             <div class="entry-head">
@@ -207,18 +320,18 @@
           <div class="entry">
             <div class="entry-head">
               <span class="entry-title">Ceará Finance (UFC) — Analista Tech &amp; Org. CF Summit</span>
-              <span class="entry-date">2026 (Concluído)</span>
+              <span class="entry-date">2026</span>
             </div>
             <ul>
               <li>Co-organização do <strong>CF Summit 2026</strong> atuando em planejamento, comunicação e relacionamento com parceiros.</li>
-              <li>Desenvolvimento de projetos de automação, análise de dados em <strong>Python</strong> e pesquisa sobre mercado financeiro.</li>
+              <li>Desenvolvimento de projetos de automação, dados em <strong>Python</strong> e app web de <strong>Fatos Relevantes da CVM</strong> (CF TECH).</li>
             </ul>
           </div>
 
           <div class="entry">
             <div class="entry-head">
               <span class="entry-title">Coco Bambu — Estagiário de Auditoria Financeira</span>
-              <span class="entry-date">Ago/2025 – Out/2025</span>
+              <span class="entry-date">Ago – Out/2025</span>
             </div>
             <ul>
               <li>Avaliação de controles internos, apoio em rotinas de contas a pagar e análise de processos financeiros.</li>
@@ -228,28 +341,28 @@
         </section>
 
         <section>
-          <h2>Projetos, Liderança &amp; Extracurriculares</h2>
+          <h2>//Projetos, Liderança &amp; Extracurriculares</h2>
           <div class="entry">
             <div class="entry-head">
-              <span class="entry-title">Desafio Quant AI — Itaú Asset</span>
+              <span class="entry-title">Fatos Relevantes CVM &amp; Estudo Eleitoral B3 (1994–2026)</span>
               <span class="entry-date">2026</span>
             </div>
             <ul>
-              <li>Desenvolvimento em equipe de soluções quantitativas aplicando análise de dados e IA em desafios de investimentos.</li>
+              <li>App web em produção com consulta por ticker/CVM e resumos com Gemini 3.1 (<a href="https://fatos-relevantes-cvm.onrender.com/" target="_blank" rel="noopener">fatos-relevantes-cvm.onrender.com</a>) e estudo econométrico em 13 slides sobre eleições na B3 (<a href="estudos/eleicoes-b3.html" target="_blank" rel="noopener">ver estudo</a>).</li>
             </ul>
           </div>
           <div class="entry">
             <div class="entry-head">
-              <span class="entry-title">Ceteris Paribus — Criador &amp; Host (Spotify / YouTube)</span>
-              <span class="entry-date">Atual</span>
+              <span class="entry-title">Desafio Quant AI — Itaú Asset · Ceteris Paribus</span>
+              <span class="entry-date">2026 · Atual</span>
             </div>
             <ul>
-              <li>Produção de conteúdo sobre economia, mercado financeiro e carreira acadêmica para redes digitais (@jackrj090603).</li>
+              <li>Participação em equipe no Desafio Quant AI Itaú Asset (dados e IA em investimentos) e produção autoral no Spotify, YouTube (@jackrodriguez393) e Instagram (@jackrj090603).</li>
             </ul>
           </div>
           <div class="entry">
             <div class="entry-head">
-              <span class="entry-title">AIESEC (Voluntário Global) · CAECO UFC · Sociedade de Debates</span>
+              <span class="entry-title">AIESEC · CAECO UFC · Sociedade de Debates UFC</span>
               <span class="entry-date">2025 – 2026</span>
             </div>
             <ul>
@@ -261,11 +374,11 @@
 
       <div>
         <section>
-          <h2>Formação Acadêmica</h2>
+          <h2>//Formação Acadêmica</h2>
           <div class="entry">
             <div class="entry-title">Universidade Federal do Ceará (UFC)</div>
             <div class="entry-sub">Bacharelado em Ciências Econômicas · FEAAC (Noturno)<br /><strong>2025 – Atual</strong></div>
-            <p style="font-size:11.5px; color:#243552;">Destaque: <strong>940 na Redação do ENEM</strong> como estrangeiro (Cursinho Popular FEA-USP).</p>
+            <p style="font-size:11.3px; color:#2b303c;">Destaque: <strong>940 na Redação do ENEM</strong> como estrangeiro (Cursinho Popular FEA-USP).</p>
           </div>
           <div class="entry">
             <div class="entry-title">ETEC Martin Luther King – SP</div>
@@ -274,7 +387,7 @@
         </section>
 
         <section>
-          <h2>Hard Skills &amp; Ferramentas</h2>
+          <h2>//Hard Skills &amp; Ferramentas</h2>
           <div class="skill-group">
             <strong>Comercial, Relacionamento &amp; CRM</strong>
             <span>Atendimento Consultivo, Negociação, Gestão de Clientes, NPS &amp; CSAT, SalesFOCO, Índecx, Adobe Commerce, Oratória</span>
@@ -294,7 +407,7 @@
         </section>
 
         <section>
-          <h2>Idiomas</h2>
+          <h2>//Idiomas</h2>
           <ul>
             <li><strong>Espanhol:</strong> Nativo (oral e escrita)</li>
             <li><strong>Português:</strong> Avançado (acadêmico e profissional)</li>
@@ -304,11 +417,11 @@
         </section>
 
         <section>
-          <h2>Cursos &amp; Certificações</h2>
+          <h2>//Cursos Complementares</h2>
           <div class="pill-row">
-            <span class="pill">IA Aplicada à Produtividade</span>
-            <span class="pill">LGPD e Controle de Dados Pessoais</span>
-            <span class="pill">Curso de Investimentos – Prof. Mira</span>
+            <span class="pill">IA aplicada à produtividade</span>
+            <span class="pill">LGPD e Dados Pessoais</span>
+            <span class="pill">Investimentos – Prof. Mira</span>
           </div>
         </section>
       </div>

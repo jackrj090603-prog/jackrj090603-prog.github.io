@@ -6,6 +6,8 @@ const TRANSLATIONS = {
     'nav.profile': '//Perfil',
     'nav.content': '//Conteúdo',
     'nav.projects': '//Projetos',
+    'nav.media': '//Mídia',
+    'nav.mentorships': '//Mentorias',
     'nav.contact': '//Contato',
     'nav.cv': 'CV ↗',
 
@@ -105,9 +107,13 @@ const TRANSLATIONS = {
     'p_yt.cat': 'Cenário Econômico · SELIC & IPCA · Estrangeiro no Brasil',
     'p_yt.desc': 'Canal onde compartilho minha trajetória real como estrangeiro construindo vida acadêmica no Brasil (ENEM e UFC) junto com análises sobre SELIC, IPCA e cenário econômico.',
     'p_yt.cta': 'Ver no YouTube',
+    'yt.coverSub': 'Cenário Econômico · Trajetória no Brasil',
     'p_ig.cat': 'Investimentos · Livros · ENEM & Pesquisas',
     'p_ig.desc': 'Perfil voltado à divulgação de investimentos, mercado financeiro, leituras recomendadas, pesquisas e bastidores da graduação em Ciências Econômicas na UFC.',
     'p_ig.cta': 'Abrir Instagram',
+    'ig.chip1': 'Investimentos',
+    'ig.chip2': 'Livros',
+    'ig.chip3': 'Pesquisas',
 
     'cat.kicker': '//MENTORIAS, AULAS & MATERIAIS',
     'cat.sub': 'Também ofereço orientações individuais, aulas de idiomas e planilha financeira gratuita pelo WhatsApp.',
@@ -136,6 +142,8 @@ const TRANSLATIONS = {
     'nav.profile': '//Profile',
     'nav.content': '//Index',
     'nav.projects': '//Projects',
+    'nav.media': '//Media',
+    'nav.mentorships': '//Mentorships',
     'nav.contact': '//Contact',
     'nav.cv': 'CV ↗',
 
@@ -235,9 +243,13 @@ const TRANSLATIONS = {
     'p_yt.cat': 'Macro Outlook · SELIC & IPCA · Foreigner in Brazil',
     'p_yt.desc': 'YouTube channel sharing my real journey as a Peruvian student building an academic career in Brazil (ENEM & UFC) alongside analyses on SELIC, inflation and macro trends.',
     'p_yt.cta': 'Watch on YouTube',
+    'yt.coverSub': 'Macro Outlook · Life in Brazil',
     'p_ig.cat': 'Investing · Books · ENEM & Research',
     'p_ig.desc': 'Instagram profile sharing investing insights, financial markets, book recommendations, research highlights and Economics life at UFC.',
     'p_ig.cta': 'Open Instagram',
+    'ig.chip1': 'Investing',
+    'ig.chip2': 'Books',
+    'ig.chip3': 'Research',
 
     'cat.kicker': '//MENTORSHIPS, CLASSES & RESOURCES',
     'cat.sub': 'I also offer 1:1 guidance, language classes and a free personal finance spreadsheet via WhatsApp.',
@@ -266,6 +278,8 @@ const TRANSLATIONS = {
     'nav.profile': '//Perfil',
     'nav.content': '//Contenido',
     'nav.projects': '//Proyectos',
+    'nav.media': '//Medios',
+    'nav.mentorships': '//Mentorías',
     'nav.contact': '//Contacto',
     'nav.cv': 'CV ↗',
 
@@ -365,9 +379,13 @@ const TRANSLATIONS = {
     'p_yt.cat': 'Escenario Económico · SELIC e IPCA · Extranjero en Brasil',
     'p_yt.desc': 'Canal donde comparto mi experiencia real como extranjero construyendo mi vida académica en Brasil (ENEM y UFC) junto con análisis sobre SELIC, IPCA y coyuntura económica.',
     'p_yt.cta': 'Ver en YouTube',
+    'yt.coverSub': 'Escenario Económico · Vida en Brasil',
     'p_ig.cat': 'Inversiones · Libros · ENEM e Investigaciones',
     'p_ig.desc': 'Perfil enfocado en inversiones, mercado financiero, libros recomendados, investigaciones y el día a día de la carrera de Ciencias Económicas en la UFC.',
     'p_ig.cta': 'Abrir Instagram',
+    'ig.chip1': 'Inversiones',
+    'ig.chip2': 'Libros',
+    'ig.chip3': 'Estudios',
 
     'cat.kicker': '//MENTORÍAS, CLASES Y MATERIALES',
     'cat.sub': 'También ofrezco asesorías individuales, clases de idiomas y una plantilla financiera gratuita por WhatsApp.',
@@ -572,5 +590,32 @@ document.querySelectorAll('[data-close-case]').forEach((el) => {
 });
 
 window.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') closeCase();
+  if (e.key === 'Escape') {
+    closeCase();
+    closeMobileMenu();
+  }
 });
+
+/* ---------- Menu Mobile Retrátil ---------- */
+const menuToggle = document.getElementById('menuToggle');
+const mobileNav = document.getElementById('mobileNav');
+
+function closeMobileMenu() {
+  if (!menuToggle || !mobileNav) return;
+  menuToggle.setAttribute('aria-expanded', 'false');
+  mobileNav.hidden = true;
+}
+
+if (menuToggle && mobileNav) {
+  menuToggle.addEventListener('click', () => {
+    const opening = mobileNav.hidden;
+    mobileNav.hidden = !opening;
+    menuToggle.setAttribute('aria-expanded', String(opening));
+  });
+  mobileNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMobileMenu);
+  });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 780) closeMobileMenu();
+  });
+}

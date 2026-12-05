@@ -38,8 +38,21 @@
         <button type="button" data-lang="en">EN</button>
         <button type="button" data-lang="es">ES</button>
       </div>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
+
+  <!-- MENU MOBILE RETRÁTIL -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Menu mobile" hidden>
+    <a href="#perfil" data-i18n="nav.profile">//Perfil</a>
+    <a href="#conteudo" data-i18n="nav.content">//Conteúdo</a>
+    <a href="#projetos" data-i18n="nav.projects">//Projetos</a>
+    <a href="#midia" data-i18n="nav.media">//Mídia</a>
+    <a href="#mentorias" data-i18n="nav.mentorships">//Mentorias</a>
+    <a href="#contato" data-i18n="nav.contact">//Contato</a>
+  </nav>
 
   <main>
     <!-- 01. HERO EDITORIAL (BRANCO PURO — "Porta [Foto] folio") -->
@@ -389,10 +402,27 @@
             </div>
           </article>
 
-          <!-- 04: YouTube -->
+          <!-- 04: YouTube (capa editorial limpa sem UI logada) -->
           <article class="media-card reveal">
-            <a class="media-thumb youtube" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener">
-              <img src="assets/projects/youtube-channel.jpg" alt="Canal do YouTube Jack Rodriguez (@jackrodriguez393)" loading="lazy" />
+            <a class="media-thumb youtube-editorial" href="https://youtube.com/@jackrodriguez393" target="_blank" rel="noopener" aria-label="Canal do YouTube Jack Rodriguez (@jackrodriguez393)">
+              <div class="ed-cover yt-cover">
+                <div class="ed-cover-top">
+                  <span class="ed-pill yt-pill"><i class="yt-play" aria-hidden="true"></i> YOUTUBE</span>
+                  <span class="ed-handle">@jackrodriguez393</span>
+                </div>
+                <div class="ed-cover-main">
+                  <img class="ed-avatar" src="assets/projects/siara-tech-sebrae.jpg" alt="Jack Rodriguez" loading="lazy" />
+                  <div class="ed-meta">
+                    <strong>Jack Rodriguez</strong>
+                    <span data-i18n="yt.coverSub">Cenário Econômico · Trajetória no Brasil</span>
+                  </div>
+                </div>
+                <div class="ed-chips">
+                  <span>SELIC &amp; IPCA</span>
+                  <span>ENEM &amp; UFC</span>
+                  <span>Macro</span>
+                </div>
+              </div>
             </a>
             <div class="media-body">
               <p class="media-num">04 · YOUTUBE · @JACKRODRIGUEZ393</p>
@@ -406,10 +436,28 @@
             </div>
           </article>
 
-          <!-- 05: Instagram -->
+          <!-- 05: Instagram (capa editorial limpa sem UI logada) -->
           <article class="media-card reveal">
-            <a class="media-thumb instagram" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener">
-              <img src="assets/projects/instagram-jack.jpg" alt="Perfil do Instagram Jack Economist (@jackrj090603)" loading="lazy" />
+            <a class="media-thumb instagram-editorial" href="https://www.instagram.com/jackrj090603" target="_blank" rel="noopener" aria-label="Perfil do Instagram Jack Economist (@jackrj090603)">
+              <div class="ed-cover ig-cover">
+                <div class="ed-cover-top">
+                  <span class="ed-pill ig-pill">INSTAGRAM</span>
+                  <span class="ed-handle">@jackrj090603</span>
+                </div>
+                <div class="ed-cover-main">
+                  <img class="ed-avatar b3-av" src="assets/projects/b3-quant.jpg" alt="Jack Economist na B3" loading="lazy" />
+                  <div class="ed-meta">
+                    <strong>Jack Economist</strong>
+                    <span>PEBR · Economia | UFC</span>
+                  </div>
+                </div>
+                <div class="ed-chips">
+                  <span data-i18n="ig.chip1">Investimentos</span>
+                  <span data-i18n="ig.chip2">Livros</span>
+                  <span>ENEM</span>
+                  <span data-i18n="ig.chip3">Pesquisas</span>
+                </div>
+              </div>
             </a>
             <div class="media-body">
               <p class="media-num">05 · INSTAGRAM · @JACKRJ090603</p>
