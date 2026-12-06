@@ -999,6 +999,50 @@ button {
   padding: 16px;
 }
 
+.case-media.contain-spotify {
+  background: #0b1a29;
+}
+
+.case-media.contain-spotify img {
+  object-fit: contain;
+  padding: 16px;
+}
+
+.case-media.youtube-editorial {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(220, 38, 38, 0.24), transparent 58%),
+    #0b0c10;
+}
+
+.case-media.instagram-editorial {
+  background:
+    radial-gradient(circle at 85% 18%, rgba(59, 130, 246, 0.24), transparent 56%),
+    radial-gradient(circle at 15% 88%, rgba(217, 119, 6, 0.16), transparent 55%),
+    #0a0c12;
+}
+
+.case-media .ed-cover {
+  padding: clamp(1.3rem, 3vw, 2.3rem);
+}
+
+.case-media .ed-avatar {
+  width: clamp(62px, 6vw, 84px) !important;
+  height: clamp(62px, 6vw, 84px) !important;
+}
+
+.case-media .ed-meta strong {
+  font-size: clamp(1.25rem, 2.1vw, 1.7rem);
+}
+
+.case-media .ed-meta span {
+  font-size: clamp(0.78rem, 1vw, 0.9rem);
+}
+
+.case-media .ed-chips span {
+  font-size: 0.68rem;
+  padding: 0.3rem 0.62rem;
+}
+
 .case-media.b3-frame img {
   object-position: 50% 45%;
 }
