@@ -19,7 +19,6 @@ const TRANSLATIONS = {
 
     'bio.kicker': '//SOBRE MIM',
     'bio.text': 'Olá! Sou <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Peru) e residente em Fortaleza (Brasil). Comecei praticamente do zero no país, estudei no Cursinho Popular da FEA-USP, alcancei <strong>940 na Redação do ENEM</strong> e hoje curso Ciências Econômicas na <strong>UFC</strong>. Meu foco é construir carreira na <strong>Área Comercial e de Negócios</strong> — unindo comunicação consultiva, CRM e gestão de clientes no <strong>SEBRAE CE</strong> à execução prática em Dados, Automação e visão econômica.',
-    'bio.origin': 'PERUANO DE ORIGEM · BRASILEIRO DE CORAÇÃO',
 
     'cv.exp': '//EXPERIÊNCIA',
     'cv.edu': '//FORMAÇÃO',
@@ -155,7 +154,6 @@ const TRANSLATIONS = {
 
     'bio.kicker': '//ABOUT ME',
     'bio.text': 'Hello! I am <strong>Jack Gregori Rodriguez</strong>, originally from Lima (Peru) and based in Fortaleza (Brazil). I started practically from scratch in Brazil, studied at FEA-USP’s community prep course, scored <strong>940/1000 on the ENEM Essay</strong>, and now pursue Economics at <strong>UFC</strong>. My career focus is <strong>Commercial & Business Development</strong> — combining consultative communication, CRM, and client management at <strong>SEBRAE CE</strong> with hands-on Data, Automation, and economic fluency.',
-    'bio.origin': 'PERUVIAN BY ROOTS · BRAZILIAN AT HEART',
 
     'cv.exp': '//EXPERIENCE',
     'cv.edu': '//EDUCATION',
@@ -291,7 +289,6 @@ const TRANSLATIONS = {
 
     'bio.kicker': '//SOBRE MÍ',
     'bio.text': '¡Hola! Soy <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Perú) y residente en Fortaleza (Brasil). Empecé prácticamente desde cero en el país, estudié en el Cursinho Popular de la FEA-USP, logré <strong>940 en Redacción del ENEM</strong> y hoy curso Ciencias Económicas en la <strong>UFC</strong>. Mi objetivo es crecer en el <strong>Área Comercial y de Negocios</strong> — uniendo comunicación consultiva, CRM y gestión de clientes en <strong>SEBRAE CE</strong> con ejecución práctica en Datos, Automatización y visión económica.',
-    'bio.origin': 'PERUANO DE ORIGEN · BRASILEÑO DE CORAZÓN',
 
     'cv.exp': '//EXPERIENCIA',
     'cv.edu': '//FORMACIÓN',
