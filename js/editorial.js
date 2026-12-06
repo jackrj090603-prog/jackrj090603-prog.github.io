@@ -18,7 +18,7 @@ const TRANSLATIONS = {
     'hero.cvBtn': 'Ver Currículo ↗',
 
     'bio.kicker': '//SOBRE MIM',
-    'bio.text': 'Olá! Sou <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Peru) e residente em Fortaleza (Brasil). Comecei praticamente do zero no país, estudei no Cursinho Popular da FEA-USP, alcancei <strong>940 na Redação do ENEM</strong> e hoje curso Ciências Econômicas na <strong>UFC</strong>. Meu foco é construir carreira na <strong>Área Comercial e de Negócios</strong> — unindo comunicação consultiva, CRM e gestão de clientes no <strong>SEBRAE CE</strong> à execução prática em Dados, Automação e visão econômica.',
+    'bio.text': 'Olá! Sou <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Peru) e residente em Fortaleza (Brasil). Estudei no Cursinho Popular da FEA-USP, alcancei <strong>940 na Redação do ENEM</strong>, curso Ciências Econômicas na <strong>UFC</strong> e atualmente tenho a oportunidade de atuar na gestão de clientes do <strong>SEBRAE CE</strong> — um ambiente que eu admiro muito e onde aprendo todos os dias unindo pessoas, dados e negócios. Meu objetivo é construir carreira na <strong>Área Comercial e de Negócios</strong>, combinando comunicação consultiva, CRM, automação e visão econômica.',
 
     'cv.exp': '//EXPERIÊNCIA',
     'cv.edu': '//FORMAÇÃO',
@@ -42,7 +42,7 @@ const TRANSLATIONS = {
 
     'edu1.degree': 'Bacharelado em Ciências Econômicas',
     'edu1.date': '2025 – Atual',
-    'edu1.desc': 'Ingresso via ENEM com 940 na redação (Cursinho Popular FEA-USP). Participação na Sociedade de Debates da UFC (oratória e negociação) e Desafio Quant AI Itaú Asset 2026.',
+    'edu1.desc': 'Ingresso via ENEM. Participação na Sociedade de Debates da UFC (oratória e negociação) e Desafio Quant AI Itaú Asset 2026.',
     'edu2.degree': 'Técnico em Administração',
     'edu2.status': '1 ano cursado',
     'edu2.desc': '1 ano cursado (incompleto) com base em gestão empresarial, finanças e organização administrativa durante o período em São Paulo, antes da mudança para Fortaleza para cursar Economia na UFC.',
@@ -112,8 +112,8 @@ const TRANSLATIONS = {
     'ig.chip2': 'Livros',
     'ig.chip3': 'Pesquisas',
 
-    'cat.kicker': '//MENTORIAS, AULAS & MATERIAIS',
-    'cat.sub': 'Também ofereço orientações individuais, aulas de idiomas e planilha financeira gratuita pelo WhatsApp.',
+    'cat.kicker': '//MENTORIAS & AULAS',
+    'cat.sub': 'Também ofereço orientações individuais e aulas de idiomas pelo WhatsApp.',
     'cat.free': 'Gratuita',
     'cat.i1': 'Planilha Financeira Pessoal',
     'cat.i2': 'Introdução à Bolsa & Investimentos',
@@ -151,7 +151,7 @@ const TRANSLATIONS = {
     'hero.cvBtn': 'View Resume ↗',
 
     'bio.kicker': '//ABOUT ME',
-    'bio.text': 'Hello! I am <strong>Jack Gregori Rodriguez</strong>, originally from Lima (Peru) and based in Fortaleza (Brazil). I started practically from scratch in Brazil, studied at FEA-USP’s community prep course, scored <strong>940/1000 on the ENEM Essay</strong>, and now pursue Economics at <strong>UFC</strong>. My career focus is <strong>Commercial & Business Development</strong> — combining consultative communication, CRM, and client management at <strong>SEBRAE CE</strong> with hands-on Data, Automation, and economic fluency.',
+    'bio.text': 'Hello! I am <strong>Jack Gregori Rodriguez</strong>, originally from Lima (Peru) and based in Fortaleza (Brazil). After studying at FEA-USP’s community prep course and scoring <strong>940/1000 on the ENEM Essay</strong>, I joined the Economics program at <strong>UFC</strong> and currently have the opportunity to work in Client Management at <strong>SEBRAE CE</strong> — a place I truly admire where I learn every day at the intersection of people, data, and business. My career focus is <strong>Commercial & Business Development</strong>, combining consultative communication, CRM, automation, and economic fluency.',
 
     'cv.exp': '//EXPERIENCE',
     'cv.edu': '//EDUCATION',
@@ -175,7 +175,7 @@ const TRANSLATIONS = {
 
     'edu1.degree': "Bachelor's in Economics",
     'edu1.date': '2025 – Present',
-    'edu1.desc': 'Admitted via ENEM with a 940/1000 essay score (FEA-USP Prep). Active in the UFC Debate Society (public speaking & negotiation) and Itaú Asset Quant AI Challenge 2026.',
+    'edu1.desc': 'Admitted via ENEM. Active in the UFC Debate Society (public speaking & negotiation) and Itaú Asset Quant AI Challenge 2026.',
     'edu2.degree': 'Technical Course in Administration',
     'edu2.status': '1 year (Incomplete)',
     'edu2.desc': 'Completed 1 year of coursework in business management, finance and administrative processes while living in São Paulo before relocating to Fortaleza to pursue Economics at UFC.',
@@ -245,8 +245,8 @@ const TRANSLATIONS = {
     'ig.chip2': 'Books',
     'ig.chip3': 'Research',
 
-    'cat.kicker': '//MENTORSHIPS, CLASSES & RESOURCES',
-    'cat.sub': 'I also offer 1:1 guidance, language classes and a free personal finance spreadsheet via WhatsApp.',
+    'cat.kicker': '//MENTORSHIPS & CLASSES',
+    'cat.sub': 'I also offer 1:1 guidance and language classes via WhatsApp.',
     'cat.free': 'Free',
     'cat.i1': 'Personal Finance Spreadsheet',
     'cat.i2': 'Intro to Stock Market & Investing',
@@ -284,7 +284,7 @@ const TRANSLATIONS = {
     'hero.cvBtn': 'Ver Currículum ↗',
 
     'bio.kicker': '//SOBRE MÍ',
-    'bio.text': '¡Hola! Soy <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Perú) y residente en Fortaleza (Brasil). Empecé prácticamente desde cero en el país, estudié en el Cursinho Popular de la FEA-USP, logré <strong>940 en Redacción del ENEM</strong> y hoy curso Ciencias Económicas en la <strong>UFC</strong>. Mi objetivo es crecer en el <strong>Área Comercial y de Negocios</strong> — uniendo comunicación consultiva, CRM y gestión de clientes en <strong>SEBRAE CE</strong> con ejecución práctica en Datos, Automatización y visión económica.',
+    'bio.text': '¡Hola! Soy <strong>Jack Gregori Rodriguez</strong>, natural de Lima (Perú) y residente en Fortaleza (Brasil). Estudié en el Cursinho Popular de la FEA-USP, logré <strong>940 en Redacción del ENEM</strong>, curso Ciencias Económicas en la <strong>UFC</strong> y actualmente tengo la oportunidad de trabajar en Gestión de Clientes en <strong>SEBRAE CE</strong> — un lugar que admiro muchísimo y donde aprendo cada día uniendo personas, datos y negocios. Mi objetivo es crecer en el <strong>Área Comercial y de Negocios</strong>, combinando comunicación consultiva, CRM, automatización y visión económica.',
 
     'cv.exp': '//EXPERIENCIA',
     'cv.edu': '//FORMACIÓN',
@@ -308,7 +308,7 @@ const TRANSLATIONS = {
 
     'edu1.degree': 'Licenciatura en Ciencias Económicas',
     'edu1.date': '2025 – Actual',
-    'edu1.desc': 'Ingreso vía ENEM con 940 en redacción (Cursinho Popular FEA-USP). Participación en la Sociedad de Debates de la UFC (oratoria y negociación) y Desafío Quant AI Itaú Asset 2026.',
+    'edu1.desc': 'Ingreso vía ENEM. Participación en la Sociedad de Debates de la UFC (oratoria y negociación) y Desafío Quant AI Itaú Asset 2026.',
     'edu2.degree': 'Técnico en Administración',
     'edu2.status': '1 año cursado',
     'edu2.desc': '1 año cursado (incompleto) con base en gestión empresarial, finanzas y organización administrativa mientras vivía en São Paulo, antes de mudarme a Fortaleza para estudiar Economía en la UFC.',
@@ -378,8 +378,8 @@ const TRANSLATIONS = {
     'ig.chip2': 'Libros',
     'ig.chip3': 'Estudios',
 
-    'cat.kicker': '//MENTORÍAS, CLASES Y MATERIALES',
-    'cat.sub': 'También ofrezco asesorías individuales, clases de idiomas y una plantilla financiera gratuita por WhatsApp.',
+    'cat.kicker': '//MENTORÍAS Y CLASES',
+    'cat.sub': 'También ofrezco asesorías individuales y clases de idiomas por WhatsApp.',
     'cat.free': 'Gratis',
     'cat.i1': 'Plantilla Financiera Personal',
     'cat.i2': 'Introducción a la Bolsa e Inversiones',
